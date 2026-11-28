@@ -92,7 +92,7 @@ export function App() {
   const [storyStep, setStoryStep] = useState(0);
   const [query, setQuery] = useState("");
   const [about, setAbout] = useState(false);
-  const [railOpen, setRailOpen] = useState(() => window.matchMedia("(min-width: 860px)").matches);
+  const [railOpen, setRailOpen] = useState(false);
   const [legendOpen, setLegendOpen] = useState(false);
   const [groups, setGroups] = useState({ base: false, regime: false, admin: false, event: false });
   const [drawer, setDrawer] = useState<null | "battles" | "people" | "detail">(null);
@@ -675,6 +675,9 @@ export function App() {
               );
             })}
           </div>
+          <p className="era-current">
+            {ERA_BANDS.find((band) => year >= band.from && year <= band.to)?.label}
+          </p>
           <input
             type="range"
             min={265}

@@ -11,6 +11,8 @@ export type LabelCandidate = {
   force?: boolean;
   /** Occupies space so other labels move aside, but is not drawn here. */
   block?: boolean;
+  /** Pixel shift applied when a forced label must move to stay whole. */
+  offsetY?: number;
 };
 
 function hits(
@@ -20,30 +22,60 @@ function hits(
   return a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 }
 
-/** Greedy screen-space declutter. Lower priority is kept first; forced labels always stay. */
+/** Shared with the map icon so the collision box matches the painted label. */
+export function labelBox(candidate: { text: string; className: string }) {
+  const person = candidate.className.includes("person");
+  const prominent = person || /regime|capital|extra/.test(candidate.className);
+  const font = prominent ? 15 : 12;
+  const w = Math.ceil(Math.max(18, candidate.text.length * font + (person ? 16 : 4)));
+  const h = person ? 22 : prominent ? 20 : 16;
+  return { w, h };
+}
+
+function boxAt(map: L.Map, candidate: LabelCandidate, dy: number, padding: number) {
+  const { w, h } = labelBox(candidate);
+  const pt = map.latLngToContainerPoint([candidate.lat, candidate.lon]);
+  const x = (candidate.anchor === "right" ? pt.x + 8 : pt.x - w / 2) - padding;
+  const y = pt.y - h / 2 + dy - padding;
+  return { x, y, w: w + padding * 2, h: h + padding * 2, pt };
+}
+
+/**
+ * Greedy screen-space declutter. Lower priority is kept first
+ * (capitals, 州, 郡, 县, then other sites and people).
+ * A label is kept whole or not at all — never shortened to a character.
+ * A forced label that would cover a higher-priority name is nudged, then dropped if it still collides.
+ */
 export function placeLabels(map: L.Map, candidates: LabelCandidate[], padding = 5): LabelCandidate[] {
   const size = map.getSize();
-  const sorted = [...candidates].sort((a, b) => {
-    if (a.force && !b.force) return -1;
-    if (!a.force && b.force) return 1;
-    return a.priority - b.priority || a.text.length - b.text.length;
-  });
+  const sorted = [...candidates].sort((a, b) => a.priority - b.priority || a.text.length - b.text.length);
   const placed: { x: number; y: number; w: number; h: number }[] = [];
   const kept: LabelCandidate[] = [];
+  const deferred: LabelCandidate[] = [];
   for (const candidate of sorted) {
-    const pt = map.latLngToContainerPoint([candidate.lat, candidate.lon]);
-    if (pt.x < -48 || pt.y < -24 || pt.x > size.x + 48 || pt.y > size.y + 24) continue;
-    const person = candidate.className.includes("person");
-    const font = person ? 14 : candidate.priority <= 0 ? 15 : 12;
-    const w = Math.max(16, candidate.text.length * font + (person ? 18 : 4));
-    const h = person ? 22 : candidate.priority <= 0 ? 20 : 16;
-    const x = candidate.anchor === "right" ? pt.x + 8 : pt.x - w / 2;
-    const y = pt.y - h / 2;
-    const box = { x: x - padding, y: y - padding, w: w + padding * 2, h: h + padding * 2 };
-    const blocked = placed.some((other) => hits(other, box));
-    if (blocked && !candidate.force) continue;
+    const box = boxAt(map, candidate, 0, padding);
+    if (box.pt.x < -48 || box.pt.y < -24 || box.pt.x > size.x + 48 || box.pt.y > size.y + 24) continue;
+    if (placed.some((other) => hits(other, box))) {
+      if (candidate.force) deferred.push(candidate);
+      continue;
+    }
     placed.push(box);
     if (!candidate.block) kept.push(candidate);
+  }
+  for (const candidate of deferred) {
+    let placedBox: { x: number; y: number; w: number; h: number } | null = null;
+    let offsetY = 0;
+    for (const dy of [28, -28, 56, -56, 84]) {
+      const box = boxAt(map, candidate, dy, padding);
+      if (!placed.some((other) => hits(other, box))) {
+        placedBox = box;
+        offsetY = dy;
+        break;
+      }
+    }
+    if (!placedBox) continue;
+    placed.push(placedBox);
+    kept.push({ ...candidate, offsetY });
   }
   return kept;
 }

@@ -14,7 +14,7 @@ import {
 import L from "leaflet";
 import type { Feature, FeatureCollection, GeoJsonObject } from "geojson";
 import { battles, extras, seats } from "../catalog";
-import { placeLabels, type LabelCandidate } from "../labels";
+import { labelBox, placeLabels, type LabelCandidate } from "../labels";
 import { LABEL_LOD, LABEL_PRIORITY } from "../lod";
 import { PEOPLE, personActive } from "../people";
 import { REGIMES, isCore, regimeColor } from "../regimes";
@@ -70,7 +70,6 @@ export function AtlasMap(props: Props) {
       <SeatLayer year={props.year} layers={props.layers} onSelect={props.onSelect} selection={props.selection} />
       <CityLayer year={props.year} enabled={props.layers.city} onSelect={props.onSelect} selection={props.selection} />
       <ExtraLayer year={props.year} enabled={props.layers.polity} onSelect={props.onSelect} selection={props.selection} />
-      <PeopleLayer year={props.year} enabled={props.layers.people} onSelect={props.onSelect} selection={props.selection} />
       <BattleLayer
         year={props.year}
         enabled={props.layers.battle}
@@ -372,12 +371,14 @@ function InteractivePolys({
   );
 }
 
-function divLabel(text: string, className: string) {
+function divLabel(text: string, className: string, anchor: "center" | "right" = "center", offsetY = 0) {
+  const { w, h } = labelBox({ text, className });
+  const safe = text.replace(/&/g, "&amp;").replace(/</g, "&lt;");
   return L.divIcon({
     className,
-    html: `<span>${text}</span>`,
-    iconSize: [0, 0],
-    iconAnchor: [0, 0],
+    html: `<span>${safe}</span>`,
+    iconSize: [w, h],
+    iconAnchor: [anchor === "right" ? -8 : w / 2, h / 2 - offsetY],
   });
 }
 
@@ -399,7 +400,7 @@ function cityInYear(feature: Feature, year: number) {
   return true;
 }
 
-function LabelDeck({ snap, year, layers, selection, showHydro }: Props) {
+function LabelDeck({ snap, year, layers, selection, showHydro, onSelect }: Props) {
   const { map, tick, zoom } = useViewTick();
   const [hydroLabels, setHydroLabels] = useState<FeatureCollection | null>(null);
   const [cities, setCities] = useState<Feature[] | null>(null);
@@ -541,17 +542,17 @@ function LabelDeck({ snap, year, layers, selection, showHydro }: Props) {
     if (layers.people) {
       const list = PEOPLE.filter((person) => personActive(person, year));
       for (const person of list) {
-        const { lat, lon } = personScreenPoint(map, person, list);
+        const mine = selection?.kind === "person" && selection.id === person.id;
+        const dim = Boolean(selection) && !mine;
         candidates.push({
-          id: `person-block-${person.id}`,
-          lat,
-          lon,
-          text: person.name.slice(-1),
-          priority: LABEL_PRIORITY.capital,
-          className: "map-label person",
-          anchor: "center",
-          force: true,
-          block: true,
+          id: `person-${person.id}`,
+          lat: person.lat,
+          lon: person.lon,
+          text: person.name,
+          priority: LABEL_PRIORITY.other,
+          className: `map-label person${dim ? " is-dim" : ""}${mine ? " is-on" : ""}`,
+          anchor: "right",
+          force: mine,
         });
       }
     }
@@ -586,14 +587,27 @@ function LabelDeck({ snap, year, layers, selection, showHydro }: Props) {
 
   return (
     <Pane name="labels" style={{ zIndex: 620 }}>
-      {placed.map((candidate) => (
-        <Marker
-          key={candidate.id}
-          position={[candidate.lat, candidate.lon]}
-          icon={divLabel(candidate.text, candidate.className)}
-          interactive={false}
-        />
-      ))}
+      {placed.map((candidate) => {
+        const personId = candidate.id.startsWith("person-") ? candidate.id.slice("person-".length) : null;
+        return (
+          <Marker
+            key={candidate.id}
+            position={[candidate.lat, candidate.lon]}
+            icon={divLabel(candidate.text, candidate.className, candidate.anchor, candidate.offsetY ?? 0)}
+            interactive={Boolean(personId)}
+            eventHandlers={
+              personId
+                ? {
+                    click: (event) => {
+                      L.DomEvent.stopPropagation(event);
+                      onSelect({ kind: "person", id: personId });
+                    },
+                  }
+                : undefined
+            }
+          />
+        );
+      })}
     </Pane>
   );
 }
@@ -779,68 +793,6 @@ function ExtraLayer({
           >
             <Tooltip>仅标都城，不绘疆界</Tooltip>
           </CircleMarker>
-        );
-      })}
-    </Pane>
-  );
-}
-
-function personScreenPoint(
-  map: L.Map,
-  person: { id: string; lat: number; lon: number },
-  list: { id: string; lat: number; lon: number }[],
-) {
-  const pile = list
-    .filter((other) => Math.abs(other.lon - person.lon) < 0.45 && Math.abs(other.lat - person.lat) < 0.45)
-    .slice()
-    .sort((a, b) => a.id.localeCompare(b.id));
-  const index = Math.max(0, pile.findIndex((other) => other.id === person.id));
-  const origin = map.latLngToContainerPoint([person.lat, person.lon]);
-  const col = index % 2;
-  const row = Math.floor(index / 2);
-  const rows = Math.ceil(pile.length / 2);
-  const point = L.point(origin.x + (col === 0 ? -22 : 22), origin.y + (row - (rows - 1) / 2) * 26);
-  const ll = map.containerPointToLatLng(point);
-  return { lat: ll.lat, lon: ll.lng };
-}
-
-function PeopleLayer({
-  year,
-  enabled,
-  onSelect,
-  selection,
-}: {
-  year: number;
-  enabled: boolean;
-  onSelect: (selection: Selection) => void;
-  selection: Selection | null;
-}) {
-  const { map, tick } = useViewTick();
-  if (!enabled) return null;
-  const list = PEOPLE.filter((person) => personActive(person, year));
-  return (
-    <Pane name="people" style={{ zIndex: 510 }}>
-      {list.map((person) => {
-        const { lat, lon } = personScreenPoint(map, person, list);
-        void tick;
-        const mine = selection?.kind === "person" && selection.id === person.id;
-        const dim = markerDim(selection, mine);
-        return (
-          <Marker
-            key={person.id}
-            position={[lat, lon]}
-            icon={divLabel(person.name.slice(-1), `map-label person${dim ? " is-dim" : ""}${mine ? " is-on" : ""}`)}
-            eventHandlers={{
-              click: (event) => {
-                L.DomEvent.stopPropagation(event);
-                onSelect({ kind: "person", id: person.id });
-              },
-            }}
-          >
-            <Tooltip>
-              {person.name} · {person.role}
-            </Tooltip>
-          </Marker>
         );
       })}
     </Pane>

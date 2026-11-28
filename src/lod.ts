@@ -8,7 +8,8 @@
  * | >= 7.0  | shown    | shown    |  closer
  *
  * Dots may appear slightly before their names. Collision priority, lowest first
- * (kept): capitals and regime names, then 州, 郡, 县, then passes, towns, rivers.
+ * (kept): capitals and regime names, then 州, 郡, 县, then passes, towns, rivers, and people.
+ * A name that does not fit is omitted whole. Person markers use the full name.
  */
 export const LABEL_LOD = {
   zhouName: 5.4,
