@@ -2,6 +2,7 @@ import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import {
   CircleMarker,
   GeoJSON,
+  ImageOverlay,
   MapContainer,
   Marker,
   Pane,
@@ -46,6 +47,19 @@ const CHINA: L.LatLngBoundsExpression = [
   [46.8, 131],
 ];
 
+const RELIEF_BOUNDS: L.LatLngBoundsExpression = [
+  [14, 88],
+  [52, 136],
+];
+
+function Relief() {
+  return (
+    <Pane name="relief" style={{ zIndex: 180 }}>
+      <ImageOverlay url="/terrain/east-asia-relief.webp" bounds={RELIEF_BOUNDS} opacity={1} pane="relief" />
+    </Pane>
+  );
+}
+
 function prefersReducedMotion() {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
@@ -62,6 +76,7 @@ export function AtlasMap(props: Props) {
     >
       <ZoomControl position="topright" />
       <SizeWatch token={props.layoutKey} />
+      <Relief />
       <Hydro year={props.year} enabled={props.showHydro} />
       <CameraRig camera={props.camera} />
       <ZoomWatch onZoom={props.onZoom} />
@@ -202,7 +217,7 @@ function Hydro({ year, enabled }: { year: number; enabled: boolean }) {
           interactive={false}
           style={(feature) => {
             const rank = Number((feature?.properties as { rank?: number } | null)?.rank ?? 4);
-            return { color: "#3e4c54", weight: rank <= 1 ? 1.1 : 0.45, opacity: 0.5 };
+            return { color: "#1e3a4a", weight: rank <= 1 ? 1.35 : 0.55, opacity: 0.78 };
           }}
         />
       )}
@@ -280,7 +295,7 @@ function SnapshotLayers({ snap, layers, hoverTitle, selection, onHover, onSelect
                 color: hot ? "#1c140e" : core ? "#3a3228" : "#6a6258",
                 weight: hot ? 2.2 : core ? 0.9 : 0.45,
                 fillColor: regimeColor(props.title),
-                fillOpacity: hot ? 0.74 : dim ? 0.34 : core ? 0.62 : 0.22,
+                fillOpacity: hot ? 0.62 : dim ? 0.28 : core ? 0.48 : 0.2,
               };
             }}
             onHover={onHover}

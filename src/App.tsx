@@ -692,13 +692,6 @@ export function App() {
         <p className="sr-only" aria-live="polite">
           公元{year}年。{eraLabel(year)}。{phase.caption}
         </p>
-        <p className="credit">
-          第三方案，不是江山时序官方站点。疆域和州界来自
-          <a href="https://github.com/DeanChensj/jiangshan-map" target="_blank" rel="noreferrer">
-            江山时序 Jiangshan Atlas
-          </a>
-          （GPL-3.0），示意而非测绘。郡、县只标治所。没有县界。
-        </p>
       </footer>
       {about && <About onClose={() => setAbout(false)} />}
     </div>
@@ -1189,6 +1182,9 @@ function About({ onClose }: { onClose: () => void }) {
           <li>政权轮廓与州界：江山时序，GPL-3.0。上游包括 historical-basemaps，并经手工改绘。示意边界，不是测绘成果。</li>
           <li>
             河流湖泊：公共领域水系，经由江山时序整理。两晋显示王景故道（公元 11–1048 年入渤海的黄河）、未夺淮的淮水和泗水、巨野泽，以及 317 年以前的云梦泽。洪泽湖和 1194 年以后的黄河夺淮故道不在本图年代里。
+          </li>
+          <li>
+            地形晕渲：Natural Earth 1:1000 万阴影晕渲，叠在 1:5000 万分层设色上，公有领域。用来看现代山河大势。不是两晋海岸线，也不是政权勘界。
           </li>
           <li>城邑点：江山时序据史籍整理，GPL-3.0。</li>
           <li>郡界、县界：没有收录。CHGIS 与 Hartwell 的郡州府边界只许学术、非商业使用，并且不得再分发，所以本图不转载。</li>

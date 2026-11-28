@@ -1,0 +1,9 @@
+East Asia shaded relief used as the map ground.
+
+Natural Earth shaded relief, 1:10,000,000, and cross-blended hypsometric tints
+with shaded relief, 1:50,000,000. Public domain.
+https://www.naturalearthdata.com/
+
+The raster shows modern physical geography (mountains, basins, plains, and the
+present coast). It is not a reconstruction of the Jin-period coastline and it
+is not a political boundary.

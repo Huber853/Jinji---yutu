@@ -1,4 +1,35 @@
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("/fonts/NotoSansSC-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("/fonts/NotoSansSC-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("/fonts/NotoSerifSC-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("/fonts/NotoSerifSC-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
+  --font-sans: "Noto Sans SC", "Source Han Sans SC", "WenQuanYi Micro Hei", sans-serif;
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
   --ink: #1c1915;
   --ink-soft: #3f382f;
   --paper: #fbf6ea;
@@ -22,7 +53,7 @@
   --motion: 220ms;
   color: var(--ink);
   background: var(--basemap);
-  font-family: "WenQuanYi Micro Hei", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--font-sans);
   font-size: var(--text-sm);
   line-height: 1.45;
   font-synthesis: none;
@@ -58,9 +89,10 @@ a { color: #6d221c; }
 .brand { display: flex; align-items: baseline; gap: var(--space-3); min-width: 0; }
 .brand h1 {
   margin: 0;
+  font-family: var(--font-serif);
   font-size: var(--text-lg);
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
 }
 .eyebrow { margin: 0; color: var(--ink-soft); font-size: var(--text-xs); letter-spacing: 0.06em; }
 .search { position: relative; flex: 1; max-width: 420px; }
@@ -157,7 +189,12 @@ a { color: #6d221c; }
   gap: var(--space-2);
   padding: var(--space-3) var(--space-4) var(--space-2);
 }
-.panel-head h2, .drawer-head h2, .detail h2 { margin: 0; font-size: var(--text-lg); font-weight: 700; }
+.panel-head h2, .drawer-head h2, .detail h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
 .panel-scroll, .drawer-body {
   flex: 1;
   overflow: auto;
@@ -282,8 +319,7 @@ a { color: #6d221c; }
   height: 100%;
   width: 100%;
   background-color: var(--basemap);
-  background-image: linear-gradient(180deg, rgba(255, 248, 230, 0.42), rgba(255, 244, 214, 0) 46%);
-  font-family: inherit;
+  font-family: var(--font-sans);
 }
 .map-error {
   position: absolute;
@@ -312,10 +348,16 @@ a { color: #6d221c; }
   text-shadow: 0 0 3px #f6edd4, 0 0 3px #f6edd4, 0 1px 0 #f6edd4;
   pointer-events: none;
 }
-.map-label.regime span, .map-label.capital span { font-size: 15px; font-weight: 700; letter-spacing: 0.06em; line-height: 20px; }
+.map-label.regime span, .map-label.capital span, .map-label.extra span {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 20px;
+}
 .map-label.zhou span, .map-label.seat span { font-size: 12px; }
 .map-label.seat span, .map-label.extra span { text-align: left; }
-.map-label.extra span { font-size: 13px; font-weight: 700; color: #3a2a55; line-height: 20px; }
+.map-label.extra span { color: #3a2a55; }
 .map-label.river span { font-size: 12px; letter-spacing: 0.18em; color: #24343c; font-weight: 650; }
 .map-label.qiao span, .map-label.zhou.qiao span { color: #2c4d66; }
 .map-label.person span {
@@ -384,10 +426,10 @@ a { color: #6d221c; }
   border-top: 1px solid var(--line);
 }
 .year-block { min-width: 0; }
-.year-figure { margin: 0; display: flex; align-items: baseline; gap: 2px; }
+.year-figure { margin: 0; display: flex; align-items: baseline; gap: 2px; font-family: var(--font-serif); }
 .year-prefix, .year-unit { font-size: var(--text-xs); color: var(--ink-soft); }
 .year-num {
-  font-family: "WenQuanYi Micro Hei Mono", ui-monospace, monospace;
+  font-family: var(--font-sans);
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum" 1;
   font-size: var(--year);
@@ -396,7 +438,7 @@ a { color: #6d221c; }
   min-width: 3ch;
   text-align: right;
 }
-.era-name { margin: 2px 0 0; font-size: var(--text-xs); color: var(--ink-soft); white-space: nowrap; }
+.era-name { margin: 2px 0 0; font-family: var(--font-serif); font-size: var(--text-xs); color: var(--ink-soft); white-space: nowrap; }
 .play-group {
   display: flex;
   align-items: center;
@@ -461,9 +503,7 @@ a { color: #6d221c; }
 .era-bands button.is-now { box-shadow: inset 0 -3px 0 var(--ink); font-weight: 700; }
 .era-current { display: none; margin: 4px 0 0; font-size: 13px; line-height: 1.35; color: var(--ink); }
 .band-wrap input[type="range"] { width: 100%; margin: 4px 0 0; accent-color: var(--ink); }
-.situation, .credit { grid-column: 1 / -1; margin: 0; }
-.situation { font-size: var(--text-sm); }
-.credit { font-size: var(--text-xs); color: var(--ink-soft); }
+.situation { grid-column: 1 / -1; margin: 0; font-size: var(--text-sm); }
 
 .sheet-bar { display: none; }
 .card-head { display: flex; gap: var(--space-3); align-items: flex-start; margin-bottom: var(--space-3); }

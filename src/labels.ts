@@ -54,7 +54,9 @@ export function placeLabels(map: L.Map, candidates: LabelCandidate[], padding = 
   const deferred: LabelCandidate[] = [];
   for (const candidate of sorted) {
     const box = boxAt(map, candidate, 0, padding);
-    if (box.pt.x < -48 || box.pt.y < -24 || box.pt.x > size.x + 48 || box.pt.y > size.y + 24) continue;
+    const inside =
+      box.x >= 2 && box.y >= 2 && box.x + box.w <= size.x - 2 && box.y + box.h <= size.y - 2;
+    if (!inside) continue;
     if (placed.some((other) => hits(other, box))) {
       if (candidate.force) deferred.push(candidate);
       continue;
@@ -67,7 +69,9 @@ export function placeLabels(map: L.Map, candidates: LabelCandidate[], padding = 
     let offsetY = 0;
     for (const dy of [28, -28, 56, -56, 84]) {
       const box = boxAt(map, candidate, dy, padding);
-      if (!placed.some((other) => hits(other, box))) {
+      const inside =
+        box.x >= 2 && box.y >= 2 && box.x + box.w <= size.x - 2 && box.y + box.h <= size.y - 2;
+      if (inside && !placed.some((other) => hits(other, box))) {
         placedBox = box;
         offsetY = dy;
         break;
