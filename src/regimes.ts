@@ -1,3 +1,5 @@
+import { displayRegimeColor } from "./palette";
+
 export type RegimeGroup = "jin" | "sixteen" | "related" | "neighbor";
 
 export type RegimeProfile = {
@@ -334,7 +336,7 @@ export const GROUP_LABEL: Record<RegimeGroup, string> = {
 };
 
 export function regimeColor(title: string): string {
-  return REGIMES[title]?.color ?? "#8d8478";
+  return displayRegimeColor(title);
 }
 
 export function isCore(title: string): boolean {

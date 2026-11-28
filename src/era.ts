@@ -47,6 +47,27 @@ export function reignOf(year: number): Reign | undefined {
   return REIGNS.find((r) => year >= r.from && year <= r.to);
 }
 
+/** Nine spans already listed in the README. Short labels are those phrases, tightened to fit a band. */
+export type EraBand = {
+  from: number;
+  to: number;
+  short: string;
+  label: string;
+  band: string;
+};
+
+export const ERA_BANDS: EraBand[] = [
+  { from: 265, to: 279, short: "吴晋", label: "西晋与孙吴并立", band: "#e7d7c8" },
+  { from: 280, to: 303, short: "太康", label: "灭吴后的统一", band: "#d5e4d6" },
+  { from: 304, to: 310, short: "汉赵", label: "汉赵、成汉兴起，八王之乱的尾声", band: "#f0d4c6" },
+  { from: 311, to: 316, short: "永嘉", label: "永嘉之乱到长安出降", band: "#f0d0cb" },
+  { from: 317, to: 349, short: "江左", label: "东晋立国，前凉、前燕、后赵、成汉并立", band: "#d3e3ec" },
+  { from: 350, to: 351, short: "冉魏", label: "冉魏、前秦", band: "#ead6e6" },
+  { from: 352, to: 375, short: "燕秦", label: "前燕、前秦先后据北", band: "#d9dced" },
+  { from: 376, to: 383, short: "前秦", label: "前秦统一北方，直到淝水", band: "#f3e0c4" },
+  { from: 384, to: 420, short: "分裂", label: "淝水后的分裂，到刘裕入长安、刘宋代晋", band: "#e2e6d2" },
+];
+
 const CN = ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九"];
 
 function cnOrdinal(n: number): string {
