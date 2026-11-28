@@ -1,0 +1,231 @@
+{
+  "from": 265,
+  "to": 420,
+  "note": "One schematic snapshot at a time. Borders are approximate.",
+  "phases": [
+    {
+      "id": "s_sanguo_c",
+      "from": 265,
+      "to": 279,
+      "file": "snapshots/s_sanguo_c.geojson",
+      "caption": "265 — 280 · 西晋代魏：司马炎建晋，与江东孙吴对峙",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_xijin_a",
+      "from": 280,
+      "to": 303,
+      "file": "snapshots/s_xijin_a.geojson",
+      "caption": "280 — 304 · 西晋太康一统：灭吴后全国重归一统",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_xijin",
+      "from": 304,
+      "to": 305,
+      "file": "snapshots/s_xijin.geojson",
+      "caption": "304 — 306 · 十六国之始：匈奴刘渊在并州起兵建汉赵",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_xijin_a2",
+      "from": 306,
+      "to": 310,
+      "file": "snapshots/s_xijin_a2.geojson",
+      "caption": "306 — 311 · 八王之乱终局与成汉称帝：李雄在蜀称帝建大成（成汉），刘渊汉赵据并州",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_xijin_b",
+      "from": 311,
+      "to": 316,
+      "file": "snapshots/s_xijin_b.geojson",
+      "caption": "311 — 316 · 永嘉之乱：汉赵攻陷洛阳俘怀帝，愍帝于长安即位，316 年长安陷落西晋亡",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_317",
+      "from": 317,
+      "to": 318,
+      "file": "snapshots/s_dongjin_317.geojson",
+      "caption": "317 — 319 · 东晋初立与汉赵、成汉、前凉、代、前燕并立：司马睿建晋于建康，北方汉赵尚未分裂",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_a0",
+      "from": 319,
+      "to": 326,
+      "file": "snapshots/s_dongjin_a0.geojson",
+      "caption": "319 — 327 · 东晋初立与两赵并立：司马睿建晋于建康，北方前赵（汉赵）与石勒后赵分据关陇河北",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_327",
+      "from": 327,
+      "to": 328,
+      "file": "snapshots/s_dongjin_327.geojson",
+      "caption": "327 — 329 · 前凉置高昌郡与两赵并立：张骏擒赵贞置高昌郡，北方前赵与后赵仍分据关陇河北",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_a",
+      "from": 329,
+      "to": 346,
+      "file": "snapshots/s_dongjin_a.geojson",
+      "caption": "329 — 347 · 后赵统一北方大部：石勒灭前赵尽有中原关陇，与东晋、成汉、前凉、前燕并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_a2",
+      "from": 347,
+      "to": 349,
+      "file": "snapshots/s_dongjin_a2.geojson",
+      "caption": "347 — 350 · 桓温灭成汉：东晋收复巴蜀，北方后赵、前凉、代、前燕并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_350",
+      "from": 350,
+      "to": 350,
+      "file": "snapshots/s_dongjin_350.geojson",
+      "caption": "350 — 351 · 冉闵代赵建冉魏：冉闵于邺城灭石鉴建冉魏，后赵残部尚据关陇襄国，与东晋、前凉、代、前燕并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_351",
+      "from": 351,
+      "to": 351,
+      "file": "snapshots/s_dongjin_351.geojson",
+      "caption": "351 — 352 · 苻健建前秦：苻健据长安称天王建前秦，与中原冉魏、辽东前燕、河西前凉、代北代国并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_b",
+      "from": 352,
+      "to": 369,
+      "file": "snapshots/s_dongjin_b.geojson",
+      "caption": "352 — 370 · 前燕灭冉魏入据中原：前秦与前燕东西对峙，东晋北伐争衡",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_b2",
+      "from": 370,
+      "to": 372,
+      "file": "snapshots/s_dongjin_b2.geojson",
+      "caption": "370 — 373 · 前秦灭前燕：苻坚、王猛攻灭前燕尽吞华北，河西前凉与塞北代国尚存",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_373",
+      "from": 373,
+      "to": 375,
+      "file": "snapshots/s_dongjin_373.geojson",
+      "caption": "373 — 376 · 前秦取梁、益：周仲孙退走南中，巴蜀入秦，河西前凉与塞北代国尚存",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_c",
+      "from": 376,
+      "to": 383,
+      "file": "snapshots/s_dongjin_c.geojson",
+      "caption": "376 — 384 · 苻坚统一北方：前秦灭前凉、代国尽兼北方，与东晋沿淮水—淝水对峙（383 淝水之战）",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_384",
+      "from": 384,
+      "to": 384,
+      "file": "snapshots/s_dongjin_384.geojson",
+      "caption": "384 — 385 · 慕容垂建后燕、姚苌建后秦：淝水战后东晋收复荆襄，前秦益州刺史仍守成都，北方再度分裂",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_385",
+      "from": 385,
+      "to": 385,
+      "file": "snapshots/s_dongjin_385.geojson",
+      "caption": "385 — 386 · 乞伏国仁建西秦、吕光建后凉：关中后秦与陇西西秦分立，吕光据姑臧建后凉",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_d0",
+      "from": 386,
+      "to": 396,
+      "file": "snapshots/s_dongjin_d0.geojson",
+      "caption": "386 — 397 · 拓跋珪复代建北魏：北魏据代北崛起，与后燕、后秦、西秦、后凉并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_397",
+      "from": 397,
+      "to": 397,
+      "file": "snapshots/s_dongjin_397.geojson",
+      "caption": "397 — 398 · 秃发乌孤建南凉、段业与沮渠蒙逊建北凉：河西裂为南凉与北凉，北魏南下中原",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_d1",
+      "from": 398,
+      "to": 398,
+      "file": "snapshots/s_dongjin_d1.geojson",
+      "caption": "398 — 399 · 北魏迁都平城称帝：拓跋珪入据中原迁都平城，后燕截为南北两部，河西南凉、北凉并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_399",
+      "from": 399,
+      "to": 403,
+      "file": "snapshots/s_dongjin_399.geojson",
+      "caption": "399 — 404 · 慕容德据广固建南燕：南燕割据青齐兖，与北魏、后秦、西秦、南凉、北凉、后燕并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_404",
+      "from": 404,
+      "to": 406,
+      "file": "snapshots/s_dongjin_404.geojson",
+      "caption": "404 — 407 · 刘裕平桓玄与谯纵建谯蜀：刘裕起兵复晋，谯纵据巴蜀建谯蜀",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_d",
+      "from": 407,
+      "to": 409,
+      "file": "snapshots/s_dongjin_d.geojson",
+      "caption": "407 — 410 · 赫连勃勃建胡夏、冯跋建北燕：胡夏据朔方、北燕代后燕，与北魏、后秦、西秦、南燕、南凉、北凉、谯蜀并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_410",
+      "from": 410,
+      "to": 412,
+      "file": "snapshots/s_dongjin_410.geojson",
+      "caption": "410 — 413 · 刘裕北伐灭南燕：攻克广固收复山东青齐，巴蜀谯蜀尚存",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_e",
+      "from": 413,
+      "to": 416,
+      "file": "snapshots/s_dongjin_e.geojson",
+      "caption": "413 — 417 · 朱龄石平谯蜀收复巴蜀：东晋尽复四川，北方北魏、后秦、西秦、胡夏、北燕、北凉并立",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_dongjin_f",
+      "from": 417,
+      "to": 419,
+      "file": "snapshots/s_dongjin_f.geojson",
+      "caption": "417 — 420 · 刘裕北伐灭后秦：收复洛阳、长安，东晋疆域北抵黄河",
+      "dynasty": "中华民国"
+    },
+    {
+      "id": "s_nanbei_0",
+      "from": 420,
+      "to": 426,
+      "file": "snapshots/s_nanbei_0.geojson",
+      "caption": "420 — 427 · 刘裕代晋建宋：南朝刘宋立国，北方北魏、胡夏、西秦、北燕、北凉并立",
+      "dynasty": "中华民国"
+    }
+  ]
+}

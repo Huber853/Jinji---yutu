@@ -1,0 +1,5737 @@
+[
+  {
+    "id": "b001",
+    "year": 270,
+    "dateLabel": "270年春（泰始六年）",
+    "name": "秃发树机能起于河西，杀秦州刺史胡烈",
+    "place": "万斛堆（安定高平一带）",
+    "modern": "万斛堆地望仅能定在安定高平一带，图中以高平附近标示，位置大致。",
+    "lon": 106.65,
+    "lat": 35.55,
+    "uncertain": true,
+    "locusNote": "万斛堆地望仅能定在安定高平一带，图中以高平附近标示，位置大致。",
+    "belligerents": [
+      "晋",
+      "河西鲜卑（秃发）"
+    ],
+    "commanders": "晋：胡烈；鲜卑：秃发树机能",
+    "outcome": "树机能败晋军，杀胡烈，凉州震动。",
+    "summary": "西晋西北边患由此大起。",
+    "citation": "《资治通鉴》卷079（泰始六年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷079_晉紀一.txt`）；并参 通鉴为主",
+    "note": "西晋西北边患由此大起。",
+    "kind": "battle",
+    "image": "/battles/001.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "万斛堆",
+        "lon": 106.65,
+        "lat": 35.55,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "高平",
+        "lon": 116.3,
+        "lat": 35.4,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "安定",
+        "lon": 107.36,
+        "lat": 35.33,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b002",
+    "year": 271,
+    "dateLabel": "271年（泰始七年）",
+    "name": "树机能杀凉州刺史牵弘",
+    "place": "青山（安定）一带",
+    "modern": "青山（安定）精确地望不详，图中标安定一带。",
+    "lon": 106.7,
+    "lat": 35.4,
+    "uncertain": true,
+    "locusNote": "青山（安定）精确地望不详，图中标安定一带。",
+    "belligerents": [
+      "晋",
+      "秃发树机能"
+    ],
+    "commanders": "晋：牵弘、苏愉；鲜卑：树机能",
+    "outcome": "晋军败，牵弘死，凉州断绝。",
+    "summary": "晋军败，牵弘死，凉州断绝。",
+    "citation": "《资治通鉴》卷079（泰始七年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷079_晉紀一.txt`）；并参 通鉴为主",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/002.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "青山",
+        "lon": 106.7,
+        "lat": 35.4,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "安定",
+        "lon": 107.36,
+        "lat": 35.33,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b003",
+    "year": 272,
+    "dateLabel": "272年秋冬（泰始八年）",
+    "name": "西陵之战（步阐降晋）",
+    "place": "西陵（今湖北宜昌）",
+    "modern": "西陵（今湖北宜昌）",
+    "lon": 111.3,
+    "lat": 30.77,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "晋",
+      "吴降将步阐、吴"
+    ],
+    "commanders": "晋：杨肇、羊祜（后援）；吴：陆抗；降将：步阐",
+    "outcome": "陆抗克西陵，诛步阐，杨肇败还。晋未能得手荆州要害。",
+    "summary": "羊祜因此更加谨慎，转而经营以德信取吴的长期战略。",
+    "citation": "《资治通鉴》卷079（泰始八年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷079_晉紀一.txt`）；并参 羊祜、杜预列传可参",
+    "note": "羊祜因此更加谨慎，转而经营以德信取吴的长期战略。",
+    "kind": "battle",
+    "image": "/battles/003.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "西陵",
+        "lon": 111.3,
+        "lat": 30.77,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "宜昌",
+        "lon": 111.29,
+        "lat": 30.7,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b004",
+    "year": 279,
+    "dateLabel": "279年（咸寧五年）",
+    "name": "马隆西征，斩秃发树机能",
+    "place": "凉州、温水一带",
+    "modern": "温水地望不很精确，图中附于凉州一带。",
+    "lon": 102.64,
+    "lat": 37.93,
+    "uncertain": true,
+    "locusNote": "温水地望不很精确，图中附于凉州一带。",
+    "belligerents": [
+      "晋",
+      "秃发树机能"
+    ],
+    "commanders": "晋：马隆；鲜卑：树机能",
+    "outcome": "马隆募勇士西进，用磁石等计通过险道，斩树机能，凉州复通。",
+    "summary": "马隆募勇士西进，用磁石等计通过险道，斩树机能，凉州复通。",
+    "citation": "《资治通鉴》卷080（咸寧五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷080_晉紀二.txt`）；并参 晋书卷057马隆传",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/004.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "凉州",
+        "lon": 102.64,
+        "lat": 37.93,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "温水",
+        "lon": 102.2,
+        "lat": 38.2,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b005",
+    "year": 279,
+    "dateLabel": "279年冬（咸寧五年）",
+    "name": "晋大举伐吴（出兵）",
+    "place": "益、荆、扬诸路并进",
+    "modern": "益、荆、扬诸路并进",
+    "lon": 119.4,
+    "lat": 35.99,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "西晋",
+      "吴"
+    ],
+    "commanders": "晋：贾充为大都督，张华等赞助；杜预出荆州，王浑出横江，王濬、唐彬下巴蜀，司马伷出涂中等",
+    "outcome": "武帝决意灭吴，六路或数路齐出，战争在次年结束。",
+    "summary": "出兵在咸宁五年冬，克吴在太康元年春。",
+    "citation": "《资治通鉴》卷080（咸寧五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷080_晉紀二.txt`）；并参 晋书武帝纪、杜预王濬传",
+    "note": "出兵在咸宁五年冬，克吴在太康元年春。",
+    "kind": "battle",
+    "image": "/battles/005.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "诸",
+        "lon": 119.4,
+        "lat": 35.99,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          104.07,
+          30.67
+        ],
+        "to": [
+          118.79,
+          32.06
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          112.14,
+          32.01
+        ],
+        "to": [
+          112.18,
+          30.35
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          116.78,
+          32.57
+        ],
+        "to": [
+          118.48,
+          31.74
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b006",
+    "year": 280,
+    "dateLabel": "280年春（太康元年）",
+    "name": "杜预克江陵、沅湘",
+    "place": "江陵及荆南诸郡",
+    "modern": "江陵及荆南诸郡",
+    "lon": 112.18,
+    "lat": 30.35,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "西晋",
+      "吴"
+    ],
+    "commanders": "晋：杜预；吴：孙歆等",
+    "outcome": "杜预克江陵，分兵徇江南，州郡多降。",
+    "summary": "灭吴战役的荆州主攻方向。",
+    "citation": "《资治通鉴》卷081（太康元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷081_晉紀三.txt`）；并参 晋书卷034杜预传",
+    "note": "灭吴战役的荆州主攻方向。",
+    "kind": "battle",
+    "image": "/battles/006.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "江陵",
+        "lon": 112.18,
+        "lat": 30.35,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "诸",
+        "lon": 119.4,
+        "lat": 35.99,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b007",
+    "year": 280,
+    "dateLabel": "280年春（太康元年）",
+    "name": "横江、版桥之战",
+    "place": "横江、版桥（今安徽和县、当涂一带）",
+    "modern": "横江、版桥（今安徽和县、当涂一带）",
+    "lon": 118.48,
+    "lat": 31.74,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "西晋",
+      "吴"
+    ],
+    "commanders": "晋：王浑、周浚；吴：丞相张悌、沈莹、诸葛靓",
+    "outcome": "晋军大破吴军，斩张悌等，吴中军溃。王浑顿兵不进，为后来与王濬争功埋下伏笔。",
+    "summary": "晋军大破吴军，斩张悌等，吴中军溃。王浑顿兵不进，为后来与王濬争功埋下伏笔。",
+    "citation": "《资治通鉴》卷081（太康元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷081_晉紀三.txt`）；并参 晋书卷042王浑传",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/007.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "横江",
+        "lon": 118.48,
+        "lat": 31.74,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "版桥",
+        "lon": 118.42,
+        "lat": 31.55,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "和县",
+        "lon": 118.35,
+        "lat": 31.74,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "当涂",
+        "lon": 118.5,
+        "lat": 31.57,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b008",
+    "year": 280,
+    "dateLabel": "280年春（太康元年）",
+    "name": "王濬楼船下建业",
+    "place": "西陵、武昌至建业（今南京）",
+    "modern": "西陵、武昌至建业（今南京）",
+    "lon": 111.3,
+    "lat": 30.77,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "西晋",
+      "吴"
+    ],
+    "commanders": "晋：王濬、唐彬；吴：孙皓",
+    "outcome": "王濬破吴江中铁锁、铁锥，克西陵、武昌，顺流直至石头，孙皓降。吴亡，全国短暂统一。",
+    "summary": "王濬报王浑：风利，不得泊也。",
+    "citation": "《资治通鉴》卷081（太康元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷081_晉紀三.txt`）；并参 晋书卷042王濬传；武帝纪",
+    "note": "王濬报王浑：风利，不得泊也。",
+    "kind": "event",
+    "image": "/battles/008.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "西陵",
+        "lon": 111.3,
+        "lat": 30.77,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "建业",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "武昌",
+        "lon": 114.89,
+        "lat": 30.4,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          111.3,
+          30.77
+        ],
+        "to": [
+          114.89,
+          30.4
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          114.89,
+          30.4
+        ],
+        "to": [
+          118.79,
+          32.06
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b009",
+    "year": 291,
+    "dateLabel": "291年春（元康元年）",
+    "name": "诛杨骏",
+    "place": "洛阳",
+    "modern": "洛阳",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "贾后",
+      "楚王玮等、杨骏"
+    ],
+    "commanders": "杨骏；贾后；楚王司马玮；孟观、李肇等",
+    "outcome": "杨骏及其党被诛，贾后临朝，汝南王亮、卫瓘共同辅政，旋即生变。",
+    "summary": "武装政变，开启此后十年的禁中与藩王交争。",
+    "citation": "《资治通鉴》卷082（元康元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷082_晉紀四.txt`）；并参 晋书卷040杨骏传、惠帝纪",
+    "note": "武装政变，开启此后十年的禁中与藩王交争。",
+    "kind": "battle",
+    "image": "/battles/009.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b010",
+    "year": 291,
+    "dateLabel": "291年六月（元康元年）",
+    "name": "楚王玮之变",
+    "place": "洛阳",
+    "modern": "洛阳",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "楚王玮",
+      "汝南王亮、卫瓘，旋为贾后所卖"
+    ],
+    "commanders": "司马玮；司马亮；卫瓘；贾后",
+    "outcome": "玮矫诏杀亮、瓘，贾后又以玮擅杀之罪诛玮。朝权进一步落入贾氏。",
+    "summary": "玮矫诏杀亮、瓘，贾后又以玮擅杀之罪诛玮。朝权进一步落入贾氏。",
+    "citation": "《资治通鉴》卷082（元康元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷082_晉紀四.txt`）；并参 晋书卷059楚王玮传",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/010.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b011",
+    "year": 294,
+    "dateLabel": "294年（元康四年）",
+    "name": "匈奴郝散反",
+    "place": "上党、洛阳附近",
+    "modern": "上党、洛阳附近",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "晋",
+      "郝散"
+    ],
+    "commanders": "郝散",
+    "outcome": "郝散攻上党，后降，被杀。其弟郝度元旋再起，关中骚动，为齐万年起事的背景。",
+    "summary": "郝散攻上党，后降，被杀。其弟郝度元旋再起，关中骚动，为齐万年起事的背景。",
+    "citation": "《资治通鉴》卷082（元康四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷082_晉紀四.txt`）；并参 通鉴晋纪",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/011.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "上党",
+        "lon": 113.11,
+        "lat": 36.2,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b012",
+    "year": 296,
+    "dateLabel": "296年（元康六年）",
+    "name": "齐万年渭南起事",
+    "place": "泾阳、渭南、关中",
+    "modern": "泾阳、渭南、关中",
+    "lon": 108.84,
+    "lat": 34.53,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "晋",
+      "氐羌齐万年"
+    ],
+    "commanders": "齐万年；晋初以梁王司马肜、夏侯骏等督军，周处、卢播等为将",
+    "outcome": "齐万年称帝，关中大乱。晋军指挥不一，连年不能决。",
+    "summary": "元康六年起，至元康九年平。",
+    "citation": "《资治通鉴》卷082（元康六年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷082_晉紀四.txt`）；并参 晋书周处传、惠帝纪",
+    "note": "元康六年起，至元康九年平。",
+    "kind": "battle",
+    "image": "/battles/012.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "泾阳",
+        "lon": 108.84,
+        "lat": 34.53,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "渭南",
+        "lon": 109.5,
+        "lat": 34.5,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "关中",
+        "lon": 108.94,
+        "lat": 34.34,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b013",
+    "year": 299,
+    "dateLabel": "299年（元康九年）",
+    "name": "六陌之战（周处战死）与孟观平齐万年",
+    "place": "六陌（扶风）及关中",
+    "modern": "六陌在扶风，精确位置有讨论。",
+    "lon": 108.94,
+    "lat": 34.34,
+    "uncertain": true,
+    "locusNote": "六陌在扶风，精确位置有讨论。",
+    "belligerents": [
+      "晋",
+      "齐万年"
+    ],
+    "commanders": "晋：周处、孟观；梁王肜掣肘；齐万年",
+    "outcome": "周处以少击众，战死六陌。孟观继之，身当矢石，十数战，擒齐万年，关中平。",
+    "summary": "周处之死与梁王肜的私怨，史书记载明确。",
+    "citation": "《资治通鉴》卷083（元康九年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷083_晉紀五.txt`）；并参 晋书卷058周处传、卷060孟观传",
+    "note": "周处之死与梁王肜的私怨，史书记载明确。",
+    "kind": "battle",
+    "image": "/battles/013.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "关中",
+        "lon": 108.94,
+        "lat": 34.34,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "六陌",
+        "lon": 108.24,
+        "lat": 34.5,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "扶风",
+        "lon": 107.4,
+        "lat": 34.52,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b014",
+    "year": 300,
+    "dateLabel": "300年四月（永康元年）",
+    "name": "赵王伦废杀贾后",
+    "place": "洛阳禁中",
+    "modern": "洛阳禁中",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "赵王伦",
+      "孙秀、贾后"
+    ],
+    "commanders": "司马伦、孙秀；贾南风",
+    "outcome": "伦入宫废贾后，寻害之，并杀其党。伦掌握朝政，旋篡位。",
+    "summary": "伦入宫废贾后，寻害之，并杀其党。伦掌握朝政，旋篡位。",
+    "citation": "《资治通鉴》卷083（永康元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷083_晉紀五.txt`）；并参 晋书卷059赵王伦传、卷031后妃",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/014.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b015",
+    "year": 301,
+    "dateLabel": "301年春夏（永寧元年）",
+    "name": "三王讨赵王伦（阳翟、洛阳）",
+    "place": "阳翟、洛阳一带",
+    "modern": "来源图专绘三王讨赵王伦（301），英文标注。许可 CC BY 4.0（Zangxuangao）。",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "来源图专绘三王讨赵王伦（301），英文标注。许可 CC BY 4.0（Zangxuangao）。",
+    "belligerents": [
+      "齐王冏",
+      "成都王颖、河间王颙、赵王伦"
+    ],
+    "commanders": "司马冏、司马颖、司马颙；伦将张泓等",
+    "outcome": "三王起兵，激战于阳翟等地，伦兵败，被诛。惠帝复辟，冏入洛辅政，八王之乱转入藩王互攻阶段。",
+    "summary": "是役规模大，洛阳附近死伤甚众。",
+    "citation": "《资治通鉴》卷084（永寧元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷084_晉紀六.txt`）；并参 晋书卷059；通鉴卷084",
+    "note": "是役规模大，洛阳附近死伤甚众。",
+    "kind": "battle",
+    "image": "/battles/015.jpg",
+    "imageKind": "source",
+    "imageCredit": "[Zangxuangao，CC BY 4.0](https://commons.wikimedia.org/wiki/File:Uprising_of_the_Three_Princes.png)",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "阳翟",
+        "lon": 113.48,
+        "lat": 34.16,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b016",
+    "year": 302,
+    "dateLabel": "302年十二月（太安元年）",
+    "name": "长沙王乂攻杀齐王冏",
+    "place": "洛阳",
+    "modern": "洛阳",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "长沙王乂",
+      "齐王冏"
+    ],
+    "commanders": "司马乂；司马冏",
+    "outcome": "河间王颙使将张方等声讨冏，长沙王乂在城内起兵，洛阳巷战，冏败被杀。",
+    "summary": "都城之内的大战，居民被祸。",
+    "citation": "《资治通鉴》卷084（太安元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷084_晉紀六.txt`）；并参 晋书卷059",
+    "note": "都城之内的大战，居民被祸。",
+    "kind": "battle",
+    "image": "/battles/016.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b017",
+    "year": 303,
+    "dateLabel": "303年（太安二年）",
+    "name": "张昌、石冰起事",
+    "place": "江夏、樊城至扬州",
+    "modern": "江夏、樊城至扬州",
+    "lon": 114.32,
+    "lat": 30.55,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "晋",
+      "张昌（后石冰）"
+    ],
+    "commanders": "张昌、石冰；晋：刘弘、陶侃、周访等",
+    "outcome": "张昌据江夏称王，遣石冰东破扬州。刘弘、陶侃、周访等讨平之。江南暂定，而蜀中流民已起。",
+    "summary": "张昌据江夏称王，遣石冰东破扬州。刘弘、陶侃、周访等讨平之。江南暂定，而蜀中流民已起。",
+    "citation": "《资治通鉴》卷085（太安二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷085_晉紀七.txt`）；并参 晋书刘弘、陶侃、周访传",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/017.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "江夏",
+        "lon": 114.32,
+        "lat": 30.55,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "樊城",
+        "lon": 112.14,
+        "lat": 32.04,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "扬州",
+        "lon": 119.42,
+        "lat": 32.39,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          114.32,
+          30.55
+        ],
+        "to": [
+          119.42,
+          32.39
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b018",
+    "year": 303,
+    "dateLabel": "303年秋冬（太安二年）",
+    "name": "河间、成都讨长沙王，洛阳攻防",
+    "place": "洛阳",
+    "modern": "洛阳",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "河间王颙",
+      "成都王颖、长沙王乂（惠帝在洛阳）"
+    ],
+    "commanders": "张方、陆机（颖军都督）等；司马乂",
+    "outcome": "张方等围洛，城中粮尽。乂坚守，陆机兵败被杀。次年张方捕杀乂。",
+    "summary": "长沙王乂是八王中较得洛阳人心者，被残忍处死。",
+    "citation": "《资治通鉴》卷085（太安二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷085_晉紀七.txt`）；并参 晋书卷059、陆机传",
+    "note": "长沙王乂是八王中较得洛阳人心者，被残忍处死。",
+    "kind": "battle",
+    "image": "/battles/018.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b019",
+    "year": 303,
+    "dateLabel": "303年（太安二年）",
+    "name": "李特攻成都，战死",
+    "place": "郫、成都一带",
+    "modern": "郫、成都一带",
+    "lon": 104.07,
+    "lat": 30.67,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "秦雍流民（李特）",
+      "晋益州刺史罗尚"
+    ],
+    "commanders": "李特、李流、李雄；罗尚",
+    "outcome": "李特破罗尚，入据少城，寻为尚所袭杀。李流、李雄继统其众。",
+    "summary": "成汉开国之战。",
+    "citation": "《资治通鉴》卷085（太安二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷085_晉紀七.txt`）；并参 晋书卷120载记李特",
+    "note": "成汉开国之战。",
+    "kind": "battle",
+    "image": "/battles/019.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "成都",
+        "lon": 104.07,
+        "lat": 30.67,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "郫",
+        "lon": 103.89,
+        "lat": 30.81,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b020",
+    "year": 304,
+    "dateLabel": "304年七月（永興元年）",
+    "name": "荡阴之战",
+    "place": "荡阴（今河南汤阴）",
+    "modern": "荡阴（今河南汤阴）",
+    "lon": 114.35,
+    "lat": 35.92,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东海王越等奉惠帝",
+      "成都王颖"
+    ],
+    "commanders": "司马越、惠帝；司马颖将石超等",
+    "outcome": "晋军大败，惠帝面中三矢，侍卫溃散，帝被迁于邺。越逃归东海。八王之乱中皇帝首次在阵前受伤被俘。",
+    "summary": "晋军大败，惠帝面中三矢，侍卫溃散，帝被迁于邺。越逃归东海。八王之乱中皇帝首次在阵前受伤被俘。",
+    "citation": "《资治通鉴》卷085（永興元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷085_晉紀七.txt`）；并参 晋书惠帝纪、卷059",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/020.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "荡阴",
+        "lon": 114.35,
+        "lat": 35.92,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b021",
+    "year": 304,
+    "dateLabel": "304年秋冬（永興元年）",
+    "name": "张方劫迁惠帝于长安；刘渊起兵",
+    "place": "洛阳至长安；左国城、离石、黎亭",
+    "modern": "本条含洛阳至长安迁帝与并州刘渊起兵两线，同框标示，并非一路进军。",
+    "lon": 111.13,
+    "lat": 37.52,
+    "uncertain": false,
+    "locusNote": "本条含洛阳至长安迁帝与并州刘渊起兵两线，同框标示，并非一路进军。",
+    "belligerents": [
+      "河间王颙",
+      "张方；匈奴刘渊"
+    ],
+    "commanders": "张方；刘渊、刘聪",
+    "outcome": "张方逼帝西迁长安，颙擅政。刘渊以‘赴国难’为名起兵，建国号汉，十六国局面正式展开。",
+    "summary": "同年李雄亦据成都称王。",
+    "citation": "《资治通鉴》卷085（永興元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷085_晉紀七.txt`）；并参 晋书惠帝纪、卷101刘渊载记",
+    "note": "同年李雄亦据成都称王。",
+    "kind": "battle",
+    "image": "/battles/021.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "左国城",
+        "lon": 111.13,
+        "lat": 37.52,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "黎亭",
+        "lon": 113.05,
+        "lat": 36.05,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b022",
+    "year": 304,
+    "dateLabel": "304年冬（永興元年）",
+    "name": "李雄取成都，称成都王",
+    "place": "成都",
+    "modern": "成都",
+    "lon": 104.07,
+    "lat": 30.67,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "李雄",
+      "罗尚（尚退）"
+    ],
+    "commanders": "李雄、李流余部；范长生等",
+    "outcome": "李雄入成都，即成都王位，后于306年称帝，国号大成。",
+    "summary": "李雄入成都，即成都王位，后于306年称帝，国号大成。",
+    "citation": "《资治通鉴》卷085（永興元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷085_晉紀七.txt`）；并参 晋书卷121李雄载记",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/022.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "成都",
+        "lon": 104.07,
+        "lat": 30.67,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b023",
+    "year": 305,
+    "dateLabel": "305年（永興二年）",
+    "name": "东海王越起兵徐州，西迎惠帝",
+    "place": "徐州、河东至长安外围",
+    "modern": "徐州、河东至长安外围",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "司马越",
+      "王浚等、河间王颙、张方"
+    ],
+    "commanders": "司马越、祁弘、宋胄等；司马颙、张方",
+    "outcome": "关东兵起，颙杀张方求和，仍不能止。战争延续到次年。",
+    "summary": "关东兵起，颙杀张方求和，仍不能止。战争延续到次年。",
+    "citation": "《资治通鉴》卷086（永興二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷086_晉紀八.txt`）；并参 晋书卷059东海王越传",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/023.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "徐州",
+        "lon": 117.18,
+        "lat": 34.26,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "河东",
+        "lon": 110.84,
+        "lat": 35.14,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          117.18,
+          34.26
+        ],
+        "to": [
+          108.94,
+          34.27
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b024",
+    "year": 306,
+    "dateLabel": "306年（光熙元年）",
+    "name": "惠帝还洛，成都王颖、河间王颙败死；光熙之乱收场",
+    "place": "长安、洛阳",
+    "modern": "来源图为八王之乱全过程概览，不单是惠帝还洛、光熙收场这一年。许可 CC BY-SA 4.0（SY）。",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "来源图为八王之乱全过程概览，不单是惠帝还洛、光熙收场这一年。许可 CC BY-SA 4.0（SY）。",
+    "belligerents": [
+      "司马越",
+      "司马颙、司马颖"
+    ],
+    "commanders": "司马越；司马颙、司马颖",
+    "outcome": "祁弘等入长安，奉帝东还。颖、颙先后被杀。越专权。惠帝旋崩，怀帝立。八王之乱大体结束，而朝政已溃、汉国已兴。",
+    "summary": "八王之乱通常起元康元年（291），讫光熙元年（306）。",
+    "citation": "《资治通鉴》卷086（光熙元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷086_晉紀八.txt`）；并参 晋书惠帝纪、卷059",
+    "note": "八王之乱通常起元康元年（291），讫光熙元年（306）。",
+    "kind": "battle",
+    "image": "/battles/024.jpg",
+    "imageKind": "source",
+    "imageCredit": "[SY，CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:War_of_the_Eight_Princes.png)",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b025",
+    "year": 307,
+    "dateLabel": "307年（永嘉元年）",
+    "name": "汲桑、石勒破邺，杀司马腾",
+    "place": "邺城",
+    "modern": "邺城",
+    "lon": 114.41,
+    "lat": 36.34,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "汲桑",
+      "石勒、晋新蔡王司马腾"
+    ],
+    "commanders": "汲桑、石勒；司马腾",
+    "outcome": "汲桑以石勒为前锋破邺，杀腾，烧邺宫，火旬日不灭。后晋军反击，汲桑败死，石勒投刘渊。",
+    "summary": "石勒由此进入汉国系统。",
+    "citation": "《资治通鉴》卷086（永嘉元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷086_晉紀八.txt`）；并参 晋书卷104石勒载记",
+    "note": "石勒由此进入汉国系统。",
+    "kind": "battle",
+    "image": "/battles/025.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "邺城",
+        "lon": 114.41,
+        "lat": 36.34,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b026",
+    "year": 307,
+    "dateLabel": "307年（永嘉元年）",
+    "name": "王弥转战青徐司豫",
+    "place": "青、徐、兖、司、豫",
+    "modern": "王弥转战青、徐、兖、司、豫，本图作区域定位，不画未经编年落实的具体进军线。",
+    "lon": 118.35,
+    "lat": 36.82,
+    "uncertain": false,
+    "locusNote": "王弥转战青、徐、兖、司、豫，本图作区域定位，不画未经编年落实的具体进军线。",
+    "belligerents": [
+      "王弥",
+      "晋地方军"
+    ],
+    "commanders": "王弥；晋：苟晞等",
+    "outcome": "王弥本为刘伯根余部，转战东方，后附刘渊，成为攻洛主力之一。",
+    "summary": "王弥本为刘伯根余部，转战东方，后附刘渊，成为攻洛主力之一。",
+    "citation": "《资治通鉴》卷086（永嘉元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷086_晉紀八.txt`）；并参 晋书卷100王弥传",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/026.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "临淄",
+        "lon": 118.35,
+        "lat": 36.82,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "彭城",
+        "lon": 117.18,
+        "lat": 34.26,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "许昌",
+        "lon": 113.85,
+        "lat": 34.04,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b027",
+    "year": 308,
+    "dateLabel": "308年（永嘉二年）",
+    "name": "刘渊称帝，汉攻壶关、黎、赵等地",
+    "place": "蒲子、平阳；上党壶关",
+    "modern": "蒲子、平阳；上党壶关",
+    "lon": 113.11,
+    "lat": 36.2,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "汉（刘渊）",
+      "晋"
+    ],
+    "commanders": "刘渊、刘聪、刘曜、石勒",
+    "outcome": "刘渊称帝，迁都蒲子，后都平阳。石勒、刘聪等分略河北、上党。",
+    "summary": "刘渊称帝，迁都蒲子，后都平阳。石勒、刘聪等分略河北、上党。",
+    "citation": "《资治通鉴》卷086（永嘉二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷086_晉紀八.txt`）；并参 晋书卷101；怀帝纪",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/027.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "上党",
+        "lon": 113.11,
+        "lat": 36.2,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "壶关",
+        "lon": 113.2,
+        "lat": 36.11,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "蒲子",
+        "lon": 110.94,
+        "lat": 36.69,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "平阳",
+        "lon": 111.52,
+        "lat": 36.08,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b028",
+    "year": 309,
+    "dateLabel": "309年（永嘉三年）",
+    "name": "汉军两次进攻洛阳不克",
+    "place": "洛阳及周边",
+    "modern": "洛阳及周边",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "汉",
+      "晋"
+    ],
+    "commanders": "刘聪、刘曜、王弥等；晋：司马越等守洛",
+    "outcome": "汉军逼洛，晋军拒却，洛阳暂存，而州郡已残。",
+    "summary": "永嘉三年事，为永嘉五年陷洛的前奏。",
+    "citation": "《资治通鉴》卷087（永嘉三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷087_晉紀九.txt`）；并参 晋书怀帝纪、卷102刘聪载记",
+    "note": "永嘉三年事，为永嘉五年陷洛的前奏。",
+    "kind": "battle",
+    "image": "/battles/028.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b029",
+    "year": 310,
+    "dateLabel": "310年（永嘉四年）",
+    "name": "刘渊卒，刘聪即位；洛阳饥困",
+    "place": "平阳；洛阳",
+    "modern": "平阳即位与洛阳饥困同时，分处两地，同框标示。",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "平阳即位与洛阳饥困同时，分处两地，同框标示。",
+    "belligerents": [
+      "汉内部及对晋",
+      "另一方"
+    ],
+    "commanders": "刘聪杀兄自立（刘和旋败）；司马越与苞晞等不和",
+    "outcome": "汉内部先有夺位之争，聪既立，加紧对洛压力。越擅权，与外军相猜。",
+    "summary": "汉内部先有夺位之争，聪既立，加紧对洛压力。越擅权，与外军相猜。",
+    "citation": "《资治通鉴》卷087（永嘉四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷087_晉紀九.txt`）；并参 晋书卷102",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/029.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "平阳",
+        "lon": 111.52,
+        "lat": 36.08,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b030",
+    "year": 311,
+    "dateLabel": "311年三至四月（永嘉五年）",
+    "name": "宁平城之战",
+    "place": "苦县宁平城（今河南鹿邑一带）",
+    "modern": "宁平城一般定在今鹿邑一带，确切城址有讨论。",
+    "lon": 115.4,
+    "lat": 33.78,
+    "uncertain": true,
+    "locusNote": "宁平城一般定在今鹿邑一带，确切城址有讨论。",
+    "belligerents": [
+      "石勒",
+      "太尉王衍等所统西晋主力"
+    ],
+    "commanders": "石勒、孔苌等；王衍、襄阳王范等奉东海王越之丧",
+    "outcome": "越先卒于项。王衍等数十万众东还，石勒追及，围而射之，晋军相践如山，王公士庶十余万无一人得免。王衍被杀。西晋在东方的主力至此被歼。",
+    "summary": "永嘉之祸的决定性野战。",
+    "citation": "《资治通鉴》卷087（永嘉五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷087_晉紀九.txt`）；并参 晋书怀帝纪、石勒载记；通鉴卷087",
+    "note": "永嘉之祸的决定性野战。",
+    "kind": "battle",
+    "image": "/battles/030.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "宁平城",
+        "lon": 115.4,
+        "lat": 33.78,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "苦县",
+        "lon": 115.48,
+        "lat": 33.86,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b031",
+    "year": 311,
+    "dateLabel": "311年六月（永嘉五年）",
+    "name": "洛阳陷落（永嘉之祸）",
+    "place": "洛阳",
+    "modern": "洛阳",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "汉（刘曜",
+      "王弥、石勒）、西晋"
+    ],
+    "commanders": "刘曜、王弥、石勒；晋怀帝司马炽，守将已残",
+    "outcome": "汉军破洛，百官士女遇害者三万余人，怀帝被送平阳。京邑焚掠，史称永嘉之祸。",
+    "summary": "西晋名存实亡，长安残局又维持五年。",
+    "citation": "《资治通鉴》卷087（永嘉五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷087_晉紀九.txt`）；并参 晋书卷005怀帝纪、卷102",
+    "note": "西晋名存实亡，长安残局又维持五年。",
+    "kind": "battle",
+    "image": "/battles/031.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b032",
+    "year": 311,
+    "dateLabel": "311年冬（永嘉五年）",
+    "name": "石勒袭杀王弥；晋臣西迎秦王邺",
+    "place": "平阳、洛阳残区；长安方向",
+    "modern": "石勒袭杀王弥与晋臣西迎秦王邺，涉及平阳、洛阳残区和长安方向，同框示意。",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "石勒袭杀王弥与晋臣西迎秦王邺，涉及平阳、洛阳残区和长安方向，同框示意。",
+    "belligerents": [
+      "石勒",
+      "王弥；晋残部"
+    ],
+    "commanders": "石勒、王弥；荀藩、贾疋、麹允、索琳等",
+    "outcome": "石勒杀王弥，并其众，益强。晋臣在关中拥立秦王司马邺，谋复长安。",
+    "summary": "石勒杀王弥，并其众，益强。晋臣在关中拥立秦王司马邺，谋复长安。",
+    "citation": "《资治通鉴》卷087（永嘉五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷087_晉紀九.txt`）；并参 晋书愍帝纪、石勒载记",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/032.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "平阳",
+        "lon": 111.52,
+        "lat": 36.08,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b033",
+    "year": 312,
+    "dateLabel": "312年（永嘉六年）",
+    "name": "晋军一度收复长安；石勒据襄国",
+    "place": "长安；襄国（今邢台）",
+    "modern": "晋军收复长安与石勒据襄国分处关中、河北，同框标示，并非一路。",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "晋军收复长安与石勒据襄国分处关中、河北，同框标示，并非一路。",
+    "belligerents": [
+      "晋贾疋等",
+      "刘曜；石勒、晋将刘演、向冰、邵续等"
+    ],
+    "commanders": "贾疋、麹允；刘曜；石勒、张宾",
+    "outcome": "贾疋等破汉军，迎秦王入长安（次年即帝位）。石勒用张宾策，进据襄国，击败附近晋军，奠定后赵基业。石勒自葛陂北还亦在此前后。",
+    "summary": "贾疋等破汉军，迎秦王入长安（次年即帝位）。石勒用张宾策，进据襄国，击败附近晋军，奠定后赵基业。石勒自葛陂北还亦在此前后。",
+    "citation": "《资治通鉴》卷088（永嘉六年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷088_晉紀十.txt`）；并参 晋书愍帝纪、卷104–105",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/033.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "襄国",
+        "lon": 114.5,
+        "lat": 37.07,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b034",
+    "year": 314,
+    "dateLabel": "314年（建興二年）",
+    "name": "石勒袭蓟，杀王浚",
+    "place": "蓟城（今北京）",
+    "modern": "蓟城（今北京）",
+    "lon": 116.4,
+    "lat": 39.92,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "石勒",
+      "王浚"
+    ],
+    "commanders": "石勒、张宾；王浚",
+    "outcome": "王浚在幽州骄侈失众。石勒用计卑辞，轻军入蓟，执杀王浚。幽冀大势归勒。",
+    "summary": "王浚传在晋书卷039？实为卷039王沈等之外，王浚附见；载记最详。",
+    "citation": "《资治通鉴》卷089（建興二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷089_晉紀十一.txt`）；并参 晋书卷039或王浚相关、石勒载记",
+    "note": "王浚传在晋书卷039？实为卷039王沈等之外，王浚附见；载记最详。",
+    "kind": "battle",
+    "image": "/battles/034.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "蓟城",
+        "lon": 116.4,
+        "lat": 39.92,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b035",
+    "year": 315,
+    "dateLabel": "315年（建興三年）",
+    "name": "刘曜攻北地，逼长安",
+    "place": "北地、冯翊至长安外围",
+    "modern": "北地、冯翊至长安外围",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "汉",
+      "晋（愍帝政权）"
+    ],
+    "commanders": "刘曜；麹允、索琳、贾疋（贾疋先已死）",
+    "outcome": "关中连年交战，晋军渐困。",
+    "summary": "关中连年交战，晋军渐困。",
+    "citation": "《资治通鉴》卷089（建興三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷089_晉紀十一.txt`）；并参 晋书愍帝纪、卷103刘曜载记",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/035.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "北地",
+        "lon": 108.98,
+        "lat": 34.9,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "冯翊",
+        "lon": 110.15,
+        "lat": 34.8,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          108.94,
+          34.27
+        ],
+        "to": [
+          110.15,
+          34.8
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b036",
+    "year": 316,
+    "dateLabel": "316年冬（建興四年）",
+    "name": "长安陷落，西晋灭亡",
+    "place": "长安",
+    "modern": "长安",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "汉刘曜",
+      "晋愍帝"
+    ],
+    "commanders": "刘曜；司马邺、麹允、索琳",
+    "outcome": "城中饥甚，米斗金二两。愍帝肉袒衔璧出降，送平阳，次年被弑。西晋亡。",
+    "summary": "司马睿已在建康，次年称晋王，318年即帝位。",
+    "citation": "《资治通鉴》卷089（建興四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷089_晉紀十一.txt`）；并参 晋书卷005愍帝纪",
+    "note": "司马睿已在建康，次年称晋王，318年即帝位。",
+    "kind": "battle",
+    "image": "/battles/036.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b037",
+    "year": 317,
+    "dateLabel": "317年（建武元年）",
+    "name": "司马睿称晋王于建康；刘琨、段匹磾盟于幽并",
+    "place": "建康；幽并",
+    "modern": "司马睿称晋王于建康，与刘琨、段匹磾盟于幽并，为同时异地之事，同框仅作定位。",
+    "lon": 118.79,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "司马睿称晋王于建康，与刘琨、段匹磾盟于幽并，为同时异地之事，同框仅作定位。",
+    "belligerents": [
+      "东晋草创；北方晋残部与鲜卑段部",
+      "另一方"
+    ],
+    "commanders": "司马睿、王导、王敦；刘琨、段匹磾",
+    "outcome": "江左政权确立。刘琨与段匹磾歃血，仍力图守住残局，但已无法西救长安。",
+    "summary": "建武元年。次年即帝位为元帝。",
+    "citation": "《资治通鉴》卷090（建武元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷090_晉紀十二.txt`）；并参 晋书元帝纪、刘琨传",
+    "note": "建武元年。次年即帝位为元帝。",
+    "kind": "event",
+    "image": "/battles/037.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "幽并",
+        "lon": 112.55,
+        "lat": 37.87,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b038",
+    "year": 318,
+    "dateLabel": "318年（太興元年）",
+    "name": "靳准之变与前后赵分立",
+    "place": "平阳",
+    "modern": "平阳",
+    "lon": 111.52,
+    "lat": 36.08,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "靳准",
+      "汉帝刘粲；刘曜、石勒来讨"
+    ],
+    "commanders": "靳准杀刘粲；刘曜称帝（前赵）；石勒攻平阳",
+    "outcome": "靳准杀汉国刘氏，旋败。刘曜改国号赵，都长安。石勒据襄国，与曜分途，后赵之势已成。",
+    "summary": "靳准杀汉国刘氏，旋败。刘曜改国号赵，都长安。石勒据襄国，与曜分途，后赵之势已成。",
+    "citation": "《资治通鉴》卷090（太興元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷090_晉紀十二.txt`）；并参 晋书卷102–105",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/038.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "平阳",
+        "lon": 111.52,
+        "lat": 36.08,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b039",
+    "year": 319,
+    "dateLabel": "319年（太興二年）",
+    "name": "祖逖进屯芦洲、淮阴，开始北伐",
+    "place": "芦洲、淮阴、谯城一带",
+    "modern": "芦洲地望不很精确，一般在淮阴附近。",
+    "lon": 119.05,
+    "lat": 33.55,
+    "uncertain": true,
+    "locusNote": "芦洲地望不很精确，一般在淮阴附近。",
+    "belligerents": [
+      "东晋祖逖",
+      "后赵（石勒）及坞壁"
+    ],
+    "commanders": "祖逖；石勒将石虎、桃豹等；坞主张平、樊雅、陈川等",
+    "outcome": "逖自募部曲渡江，中流击楫，进屯淮北，攻取谯城等地，北方坞壁或降或抗拒。",
+    "summary": "北伐延续至321年逖卒。",
+    "citation": "《资治通鉴》卷091（太興二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷091_晉紀十三.txt`）；并参 晋书卷062祖逖传",
+    "note": "北伐延续至321年逖卒。",
+    "kind": "battle",
+    "image": "/battles/039.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "芦洲",
+        "lon": 119.05,
+        "lat": 33.55,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "淮阴",
+        "lon": 119.03,
+        "lat": 33.62,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "谯城",
+        "lon": 115.78,
+        "lat": 33.88,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          118.79,
+          32.06
+        ],
+        "to": [
+          119.03,
+          33.62
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b040",
+    "year": 320,
+    "dateLabel": "320年（太興三年）",
+    "name": "浚仪、蓬关之争",
+    "place": "浚仪、蓬关（今开封一带）",
+    "modern": "蓬关地望大致在今开封一带。",
+    "lon": 114.35,
+    "lat": 34.8,
+    "uncertain": true,
+    "locusNote": "蓬关地望大致在今开封一带。",
+    "belligerents": [
+      "祖逖",
+      "后赵桃豹、陈川"
+    ],
+    "commanders": "祖逖、韩潜；桃豹、陈川（叛晋附勒）",
+    "outcome": "陈川叛，逖与后赵争浚仪，用布囊运土、运粮之计逼桃豹退走，河南城堡多归逖。石勒憚逖，不敢窥兵。",
+    "summary": "陈川叛，逖与后赵争浚仪，用布囊运土、运粮之计逼桃豹退走，河南城堡多归逖。石勒憚逖，不敢窥兵。",
+    "citation": "《资治通鉴》卷091（太興三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷091_晉紀十三.txt`）；并参 晋书祖逖传",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/040.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "浚仪",
+        "lon": 114.35,
+        "lat": 34.8,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "蓬关",
+        "lon": 114.45,
+        "lat": 34.7,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b041",
+    "year": 321,
+    "dateLabel": "321年秋（太興四年）",
+    "name": "祖逖卒，北伐中止",
+    "place": "雍丘",
+    "modern": "雍丘",
+    "lon": 114.78,
+    "lat": 34.55,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋",
+      "后赵"
+    ],
+    "commanders": "祖逖病卒；后任祖约不能继其功",
+    "outcome": "逖卒后，石勒进逼，已复之地渐失。江左失去一次最有希望的中原经营。",
+    "summary": "逖卒后，石勒进逼，已复之地渐失。江左失去一次最有希望的中原经营。",
+    "citation": "《资治通鉴》卷091（太興四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷091_晉紀十三.txt`）；并参 晋书祖逖传、元帝纪",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/041.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "雍丘",
+        "lon": 114.78,
+        "lat": 34.55,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b042",
+    "year": 322,
+    "dateLabel": "322年春（永昌元年）",
+    "name": "王敦第一次起兵（石头之变）",
+    "place": "武昌至建康石头城",
+    "modern": "武昌至建康石头城",
+    "lon": 118.74,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "王敦",
+      "晋元帝（刘隗、刁协等）"
+    ],
+    "commanders": "王敦、王导（在朝）、沈充；刘隗、刁协、周顗、戴渊、周札",
+    "outcome": "敦以诛刘隗为名东下，入石头。刁协、戴渊、周顗等死，隗奔石勒。元帝受制，旋崩。",
+    "summary": "是东晋第一次大规模内乱。",
+    "citation": "《资治通鉴》卷092（永昌元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷092.txt`）；并参 晋书卷098王敦传、元帝纪",
+    "note": "是东晋第一次大规模内乱。",
+    "kind": "battle",
+    "image": "/battles/042.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "石头城",
+        "lon": 118.74,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "武昌",
+        "lon": 114.89,
+        "lat": 30.4,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          114.89,
+          30.4
+        ],
+        "to": [
+          118.79,
+          32.06
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b043",
+    "year": 323,
+    "dateLabel": "323年（太寧元年）",
+    "name": "石勒兼青州，杀曹嶷",
+    "place": "广固、青州",
+    "modern": "广固、青州",
+    "lon": 118.48,
+    "lat": 36.7,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "后赵",
+      "曹嶷"
+    ],
+    "commanders": "石勒将；曹嶷",
+    "outcome": "曹嶷据青州，降附不定，终为石勒所灭。后赵东方益广。",
+    "summary": "曹嶷据青州，降附不定，终为石勒所灭。后赵东方益广。",
+    "citation": "《资治通鉴》卷092（太寧元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷092.txt`）；并参 晋书石勒载记",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/043.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "青州",
+        "lon": 118.48,
+        "lat": 36.7,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b044",
+    "year": 324,
+    "dateLabel": "324年（太寧二年）",
+    "name": "王敦再反与明帝平乱",
+    "place": "姑孰、江宁、建康外围",
+    "modern": "姑孰、江宁、建康外围",
+    "lon": 118.79,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "王敦（病重）及其党钱凤",
+      "沈充、明帝"
+    ],
+    "commanders": "明帝司马绍、温峤、段秀等；钱凤、沈充、王含",
+    "outcome": "敦再谋篡，病死于军。明帝事先部署，击斩钱凤，沈充败死。王敦之乱平。",
+    "summary": "太宁二年。",
+    "citation": "《资治通鉴》卷093（太寧二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷093_晉紀十五.txt`）；并参 晋书明帝纪、卷098",
+    "note": "太宁二年。",
+    "kind": "battle",
+    "image": "/battles/044.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "姑孰",
+        "lon": 118.5,
+        "lat": 31.57,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "江宁",
+        "lon": 118.84,
+        "lat": 31.95,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b045",
+    "year": 327,
+    "dateLabel": "327年冬（咸和二年）",
+    "name": "苏峻、祖约起兵",
+    "place": "历阳至建康",
+    "modern": "历阳至建康",
+    "lon": 118.79,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "苏峻",
+      "祖约、庾亮执政的东晋"
+    ],
+    "commanders": "苏峻、祖约；庾亮、司马流等",
+    "outcome": "庾亮欲征苏峻入京削其兵。峻与祖约以讨庾亮为名起兵。",
+    "summary": "战事在328年达到高潮。",
+    "citation": "《资治通鉴》卷093（咸和二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷093_晉紀十五.txt`）；并参 晋书成帝纪、苏峻传（卷100）",
+    "note": "战事在328年达到高潮。",
+    "kind": "battle",
+    "image": "/battles/045.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "历阳",
+        "lon": 118.48,
+        "lat": 31.74,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          118.48,
+          31.74
+        ],
+        "to": [
+          118.79,
+          32.06
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b046",
+    "year": 328,
+    "dateLabel": "328年春（咸和三年）",
+    "name": "苏峻陷建康，迁帝于石头",
+    "place": "建康、石头城",
+    "modern": "建康、石头城",
+    "lon": 118.74,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "苏峻",
+      "东晋朝廷"
+    ],
+    "commanders": "苏峻；庾亮战败奔寻阳，温峤、陶侃来援",
+    "outcome": "峻破建康，突围而入，因帝于石头，纵兵大掠。庾亮奔温峤。",
+    "summary": "峻破建康，突围而入，因帝于石头，纵兵大掠。庾亮奔温峤。",
+    "citation": "《资治通鉴》卷094（咸和三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷094_晉紀十六.txt`）；并参 晋书成帝纪、卷100",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/046.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "石头城",
+        "lon": 118.74,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b047",
+    "year": 328,
+    "dateLabel": "328年（咸和三年）",
+    "name": "寻阳之盟与白石、石头之战，苏峻死",
+    "place": "寻阳；白石；石头城",
+    "modern": "白石在建康附近，确切位置不很精确。",
+    "lon": 118.74,
+    "lat": 32.06,
+    "uncertain": true,
+    "locusNote": "白石在建康附近，确切位置不很精确。",
+    "belligerents": [
+      "陶侃",
+      "温峤、庾亮等、苏峻"
+    ],
+    "commanders": "陶侃为盟主，温峤、庾亮；苏峻、苏逸",
+    "outcome": "三方会盟西进。峻轻骑突击，坠马被斩。其弟苏逸继续据石头，至明年平。",
+    "summary": "咸和三年。此为东晋最危急的一次建康失陷（内乱）。",
+    "citation": "《资治通鉴》卷094（咸和三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷094_晉紀十六.txt`）；并参 晋书陶侃、温峤传、成帝纪",
+    "note": "咸和三年。此为东晋最危急的一次建康失陷（内乱）。",
+    "kind": "battle",
+    "image": "/battles/047.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "石头城",
+        "lon": 118.74,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "白石",
+        "lon": 118.75,
+        "lat": 32.14,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "寻阳",
+        "lon": 115.99,
+        "lat": 29.73,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b048",
+    "year": 328,
+    "dateLabel": "328年（咸和三年）",
+    "name": "洛阳城西之战（石勒擒刘曜）",
+    "place": "洛阳城西",
+    "modern": "洛阳城西",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "后赵石勒",
+      "前赵刘曜"
+    ],
+    "commanders": "石勒、石虎、石堪、石聪；刘曜",
+    "outcome": "刘曜围金墉（洛阳），醉酒轻敌。石勒驰救，大破赵军于城西，擒曜。前赵主力被歼。",
+    "summary": "决定北方归属的大战。",
+    "citation": "《资治通鉴》卷094（咸和三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷094_晉紀十六.txt`）；并参 晋书卷105石勒载记、卷103刘曜载记；通鉴卷094",
+    "note": "决定北方归属的大战。",
+    "kind": "battle",
+    "image": "/battles/048.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b049",
+    "year": 329,
+    "dateLabel": "329年（咸和四年）",
+    "name": "后赵灭前赵；平苏逸",
+    "place": "上邽；建康石头",
+    "modern": "后赵灭前赵在上邽，平苏逸在建康石头，两地相距极远，同框仅示同年两事。",
+    "lon": 118.79,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "后赵灭前赵在上邽，平苏逸在建康石头，两地相距极远，同框仅示同年两事。",
+    "belligerents": [
+      "后赵",
+      "前赵残部；晋平苏逸"
+    ],
+    "commanders": "石虎克上邽，杀刘熙等；陶侃等平苏逸",
+    "outcome": "前赵亡。后赵统一北中国的大部分。建康内乱亦在同年结束。",
+    "summary": "前赵亡。后赵统一北中国的大部分。建康内乱亦在同年结束。",
+    "citation": "《资治通鉴》卷094（咸和四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷094_晉紀十六.txt`）；并参 晋书石勒载记、成帝纪",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/049.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "石头",
+        "lon": 118.74,
+        "lat": 32.06,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "上邽",
+        "lon": 105.72,
+        "lat": 34.58,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b050",
+    "year": 333,
+    "dateLabel": "333年（咸和八年）",
+    "name": "石勒卒，石虎夺位",
+    "place": "襄国",
+    "modern": "襄国",
+    "lon": 114.5,
+    "lat": 37.07,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "石虎",
+      "石弘等"
+    ],
+    "commanders": "石虎（季龙）；石弘",
+    "outcome": "勒死，虎杀其嗣而自立（先挟石弘，不久废杀）。后赵政治转向残暴。",
+    "summary": "权力斗争，伴随武装。",
+    "citation": "《资治通鉴》卷095（咸和八年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷095_晉紀十七.txt`）；并参 晋书卷106石虎载记",
+    "note": "权力斗争，伴随武装。",
+    "kind": "event",
+    "image": "/battles/050.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "襄国",
+        "lon": 114.5,
+        "lat": 37.07,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b051",
+    "year": 337,
+    "dateLabel": "337年（咸康三年）",
+    "name": "慕容皝称燕王；破段辽",
+    "place": "棘城、辽西",
+    "modern": "棘城、辽西",
+    "lon": 121.24,
+    "lat": 41.53,
+    "uncertain": true,
+    "locusNote": "",
+    "belligerents": [
+      "前燕慕容皝",
+      "段部鲜卑"
+    ],
+    "commanders": "慕容皝；段辽",
+    "outcome": "皝称燕王（前燕建国关键一步），与段氏、宇文氏争辽西，段辽败奔。",
+    "summary": "皝称燕王（前燕建国关键一步），与段氏、宇文氏争辽西，段辽败奔。",
+    "citation": "《资治通鉴》卷095（咸康三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷095_晉紀十七.txt`）；并参 晋书卷109慕容皝载记",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/051.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "棘城",
+        "lon": 121.24,
+        "lat": 41.53,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "辽西",
+        "lon": 120.7,
+        "lat": 40.95,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b052",
+    "year": 338,
+    "dateLabel": "338年（咸康四年）",
+    "name": "石虎攻燕，围棘城不克",
+    "place": "棘城",
+    "modern": "棘城",
+    "lon": 121.24,
+    "lat": 41.53,
+    "uncertain": true,
+    "locusNote": "",
+    "belligerents": [
+      "后赵",
+      "前燕"
+    ],
+    "commanders": "石虎；慕容皝",
+    "outcome": "虎起大军攻燕，不能克棘城，退兵。燕得保全，并乘机发展。",
+    "summary": "虎起大军攻燕，不能克棘城，退兵。燕得保全，并乘机发展。",
+    "citation": "《资治通鉴》卷096（咸康四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷096_晉紀十八.txt`）；并参 晋书慕容皝载记、石虎载记",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/052.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "棘城",
+        "lon": 121.24,
+        "lat": 41.53,
+        "side": 0,
+        "uncertain": true
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b053",
+    "year": 339,
+    "dateLabel": "339年（咸康五年）",
+    "name": "后赵攻晋邾城等地；庾亮谋北伐不果",
+    "place": "邾城（湖北黄冈一带）及泗汉",
+    "modern": "邾城（湖北黄冈一带）及泗汉",
+    "lon": 114.87,
+    "lat": 30.44,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "后赵",
+      "东晋"
+    ],
+    "commanders": "石虎将夔安、石鉴等；晋庾亮谋出兵，毛宝等守邾",
+    "outcome": "后赵攻陷邾城，晋将毛宝等败死。庾亮北伐之议受挫。",
+    "summary": "后赵攻陷邾城，晋将毛宝等败死。庾亮北伐之议受挫。",
+    "citation": "《资治通鉴》卷096（咸康五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷096_晉紀十八.txt`）；并参 晋书庾亮传、成帝纪",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/053.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "邾城",
+        "lon": 114.87,
+        "lat": 30.44,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "泗",
+        "lon": 117.2,
+        "lat": 34.0,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b054",
+    "year": 346,
+    "dateLabel": "346年冬（永和二年）",
+    "name": "桓温伐成汉（出兵）",
+    "place": "青衣、彭模至成都",
+    "modern": "青衣、彭模至成都",
+    "lon": 104.07,
+    "lat": 30.67,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋桓温",
+      "成汉李势"
+    ],
+    "commanders": "桓温、周抚、袁乔；李势、李福、李权",
+    "outcome": "温自江陵入蜀，士卒少而决心坚。",
+    "summary": "决战在347年春。",
+    "citation": "《资治通鉴》卷097（永和二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷097_晉紀十九.txt`）；并参 晋书桓温传、卷121李势",
+    "note": "决战在347年春。",
+    "kind": "battle",
+    "image": "/battles/054.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "成都",
+        "lon": 104.07,
+        "lat": 30.67,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "青衣",
+        "lon": 103.01,
+        "lat": 29.8,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "彭模",
+        "lon": 104.15,
+        "lat": 29.55,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          112.18,
+          30.35
+        ],
+        "to": [
+          104.15,
+          29.55
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          104.15,
+          29.55
+        ],
+        "to": [
+          104.07,
+          30.67
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b055",
+    "year": 347,
+    "dateLabel": "347年春（永和三年）",
+    "name": "彭模、成都之战，成汉亡",
+    "place": "彭模、成都",
+    "modern": "彭模、成都",
+    "lon": 104.07,
+    "lat": 30.67,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋",
+      "成汉"
+    ],
+    "commanders": "桓温；李势",
+    "outcome": "温舍物资，径进至成都，破李势。势降，成汉亡。蜀地入晋。",
+    "summary": "桓温威名始盛。",
+    "citation": "《资治通鉴》卷097（永和三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷097_晉紀十九.txt`）；并参 晋书卷098、卷121；通鉴卷097",
+    "note": "桓温威名始盛。",
+    "kind": "battle",
+    "image": "/battles/055.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "成都",
+        "lon": 104.07,
+        "lat": 30.67,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "彭模",
+        "lon": 104.15,
+        "lat": 29.55,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b056",
+    "year": 349,
+    "dateLabel": "349年（永和五年）",
+    "name": "石虎死，后赵大乱；梁犊起义",
+    "place": "邺、长安、洛阳一带",
+    "modern": "石虎死后后赵大乱及梁犊起义，波及邺、长安、洛阳一带，本图作区域形势，不细画未经编年落实的进军线。",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "石虎死后后赵大乱及梁犊起义，波及邺、长安、洛阳一带，本图作区域形势，不细画未经编年落实的进军线。",
+    "belligerents": [
+      "后赵宗室内斗；戍卒梁犊",
+      "另一方"
+    ],
+    "commanders": "石世、石遵、石鉴、冉闵、张豺、梁犊",
+    "outcome": "虎死，诸子相杀，冉闵（石闵）执兵柄。梁犊以戍卒反，关中大扰，后被镇压。后赵已到崩溃边缘。",
+    "summary": "虎死，诸子相杀，冉闵（石闵）执兵柄。梁犊以戍卒反，关中大扰，后被镇压。后赵已到崩溃边缘。",
+    "citation": "《资治通鉴》卷098（永和五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷098.txt`）；并参 晋书卷107",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/056.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "邺",
+        "lon": 114.41,
+        "lat": 36.34,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b057",
+    "year": 350,
+    "dateLabel": "350年（永和六年）",
+    "name": "冉闵杀石鉴，称帝（冉魏）；后赵残部据襄国",
+    "place": "邺；襄国",
+    "modern": "冉闵称帝于邺，后赵残部据襄国，两地并标。",
+    "lon": 114.5,
+    "lat": 37.07,
+    "uncertain": false,
+    "locusNote": "冉闵称帝于邺，后赵残部据襄国，两地并标。",
+    "belligerents": [
+      "冉闵",
+      "石氏；诸胡"
+    ],
+    "commanders": "冉闵；石祗、石琨等",
+    "outcome": "闵杀鉴，改国号魏。下令杀胡羯，死者极众。石祗在襄国称帝，与闵相攻。慕容儁亦开始南下。",
+    "summary": "杀胡令见冉闵载记。",
+    "citation": "《资治通鉴》卷098（永和六年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷098.txt`）；并参 晋书卷107冉闵",
+    "note": "杀胡令见冉闵载记。",
+    "kind": "event",
+    "image": "/battles/057.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "襄国",
+        "lon": 114.5,
+        "lat": 37.07,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "邺",
+        "lon": 114.41,
+        "lat": 36.34,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b058",
+    "year": 351,
+    "dateLabel": "351年（永和七年）",
+    "name": "苻健入关，前秦立国；襄国石祗败死",
+    "place": "长安；襄国",
+    "modern": "苻健入关立前秦与襄国石祗败死，分处关中、河北。",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "苻健入关立前秦与襄国石祗败死，分处关中、河北。",
+    "belligerents": [
+      "苻健",
+      "杜洪等；冉闵、石祗"
+    ],
+    "commanders": "苻健、苻雄；石祗为部将所杀",
+    "outcome": "苻健据长安，称天王，国号秦（前秦）。后赵残焰熄灭。",
+    "summary": "苻健据长安，称天王，国号秦（前秦）。后赵残焰熄灭。",
+    "citation": "《资治通鉴》卷099（永和七年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷099_晉紀二十一.txt`）；并参 晋书卷112苻健载记",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/058.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "襄国",
+        "lon": 114.5,
+        "lat": 37.07,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b059",
+    "year": 352,
+    "dateLabel": "352年（永和八年）",
+    "name": "廉台之战，冉闵死，冉魏亡",
+    "place": "廉台（魏昌一带，今河北）",
+    "modern": "廉台在魏昌一带（今河北无极、定州附近），确切战场范围依史书，位置大致。",
+    "lon": 114.7,
+    "lat": 38.15,
+    "uncertain": true,
+    "locusNote": "廉台在魏昌一带（今河北无极、定州附近），确切战场范围依史书，位置大致。",
+    "belligerents": [
+      "前燕",
+      "冉魏"
+    ],
+    "commanders": "慕容恪、慕容儁；冉闵",
+    "outcome": "闵恃勇，以步卒击燕骑兵，败于廉台，被擒，送龙城处死。燕入邺。冉魏亡。",
+    "summary": "前燕由此据有河北。",
+    "citation": "《资治通鉴》卷099（永和八年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷099_晉紀二十一.txt`）；并参 晋书卷107、卷110慕容儁载记",
+    "note": "前燕由此据有河北。",
+    "kind": "battle",
+    "image": "/battles/059.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "廉台",
+        "lon": 114.7,
+        "lat": 38.15,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "魏昌",
+        "lon": 115.0,
+        "lat": 38.35,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "河北",
+        "lon": 110.6,
+        "lat": 34.75,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b060",
+    "year": 353,
+    "dateLabel": "353年（永和九年）",
+    "name": "殷浩北伐，山桑之败",
+    "place": "许昌、洛阳方向；山桑（安徽蒙城北）",
+    "modern": "殷浩北伐指向许昌、洛阳，溃败在山桑（今安徽蒙城北）。",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "殷浩北伐指向许昌、洛阳，溃败在山桑（今安徽蒙城北）。",
+    "belligerents": [
+      "东晋殷浩",
+      "姚襄（先为晋将，旋叛）"
+    ],
+    "commanders": "殷浩、魏憬等；姚襄",
+    "outcome": "浩以姚襄为先锋，猜忌激变，襄反击，浩大败于山桑，器械军储尽弃。晋朝清谈名士主兵的一次惨败。",
+    "summary": "浩以姚襄为先锋，猜忌激变，襄反击，浩大败于山桑，器械军储尽弃。晋朝清谈名士主兵的一次惨败。",
+    "citation": "《资治通鉴》卷099（永和九年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷099_晉紀二十一.txt`）；并参 晋书卷077殷浩传",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/060.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "许昌",
+        "lon": 113.85,
+        "lat": 34.04,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "山桑",
+        "lon": 116.55,
+        "lat": 33.35,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "蒙城",
+        "lon": 116.56,
+        "lat": 33.26,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b061",
+    "year": 354,
+    "dateLabel": "354年（永和十年）",
+    "name": "桓温第一次北伐（灞上）",
+    "place": "武关、灞上、长安外围",
+    "modern": "武关、灞上、长安外围",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋桓温",
+      "前秦苻健"
+    ],
+    "commanders": "桓温、司马勋；苻健、苻苌、苻雄",
+    "outcome": "温自江陵经武关入关中，进屯灞上，三辅父老迎劳。苻氏坚壁清野，温以粮运不继退军，苻苌等追击，晋军有亡失。未克长安。",
+    "summary": "民有持牛酒迎温者，而温不能留。",
+    "citation": "《资治通鉴》卷099（永和十年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷099_晉紀二十一.txt`）；并参 晋书桓温传、卷112；通鉴卷099",
+    "note": "民有持牛酒迎温者，而温不能留。",
+    "kind": "battle",
+    "image": "/battles/061.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "武关",
+        "lon": 110.2,
+        "lat": 33.6,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "灞上",
+        "lon": 109.06,
+        "lat": 34.27,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          112.18,
+          30.35
+        ],
+        "to": [
+          110.2,
+          33.6
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          110.2,
+          33.6
+        ],
+        "to": [
+          109.06,
+          34.27
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b062",
+    "year": 356,
+    "dateLabel": "356年（永和十二年）",
+    "name": "桓温第二次北伐，伊水破姚襄，收复洛阳",
+    "place": "伊水、洛阳",
+    "modern": "伊水、洛阳",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋",
+      "姚襄（时据许、洛一带）"
+    ],
+    "commanders": "桓温；姚襄",
+    "outcome": "温败姚襄于伊水，襄奔平阳（后入关为苻氏所杀）。温修洛阳陵寝，留兵戍洛而还。洛阳暂复。",
+    "summary": "温败姚襄于伊水，襄奔平阳（后入关为苻氏所杀）。温修洛阳陵寝，留兵戍洛而还。洛阳暂复。",
+    "citation": "《资治通鉴》卷100（永和十二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷100_晉紀二十二.txt`）；并参 晋书桓温传、穆帝纪；通鉴卷100",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/062.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "伊水",
+        "lon": 112.55,
+        "lat": 34.55,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          113.85,
+          34.04
+        ],
+        "to": [
+          112.454,
+          34.619
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b063",
+    "year": 358,
+    "dateLabel": "358年（昇平二年）",
+    "name": "谢万北驻下蔡，军溃",
+    "place": "下蔡、涡阳、颍、泗一带",
+    "modern": "下蔡、涡阳、颍、泗一带",
+    "lon": 116.25,
+    "lat": 32.85,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋",
+      "前燕压力下的北境"
+    ],
+    "commanders": "谢万（安之弟），郗昙等",
+    "outcome": "谢万矜傲失众，军未战而溃，晋尽失许、颍、谯、沛诸郡县。谢万被废。",
+    "summary": "北境再坏，为后来洛阳再失的先声。",
+    "citation": "《资治通鉴》卷100（昇平二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷100_晉紀二十二.txt`）；并参 晋书谢万传（谢安传附）、穆帝纪",
+    "note": "北境再坏，为后来洛阳再失的先声。",
+    "kind": "battle",
+    "image": "/battles/063.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "下蔡",
+        "lon": 116.25,
+        "lat": 32.85,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "涡阳",
+        "lon": 116.22,
+        "lat": 33.5,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "泗",
+        "lon": 117.2,
+        "lat": 34.0,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b064",
+    "year": 365,
+    "dateLabel": "365年（興寧三年）",
+    "name": "前燕取洛阳、许昌",
+    "place": "洛阳、许昌",
+    "modern": "洛阳、许昌",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "前燕",
+      "东晋戍军"
+    ],
+    "commanders": "慕容恪；晋洛阳守将",
+    "outcome": "慕容恪攻取洛阳，河南再次落入北方政权。东晋第二次北伐的成果流失。",
+    "summary": "约在兴宁三年。",
+    "citation": "《资治通鉴》卷101（興寧三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷101_晉紀二十三.txt`）；并参 晋书卷111慕容暐载记、哀帝纪",
+    "note": "约在兴宁三年。",
+    "kind": "battle",
+    "image": "/battles/064.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "许昌",
+        "lon": 113.85,
+        "lat": 34.04,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b065",
+    "year": 369,
+    "dateLabel": "369年（太和四年）",
+    "name": "桓温第三次北伐，枋头之败",
+    "place": "湖陆、枋头、仓垣（黄河下游）",
+    "modern": "来源图为桓温三次北伐合图，不单是枋头一役；第一次、第二次北伐另有本库示意图（第61、62条）。许可 CC BY-SA 4.0（SY）。",
+    "lon": 116.65,
+    "lat": 35.0,
+    "uncertain": false,
+    "locusNote": "来源图为桓温三次北伐合图，不单是枋头一役；第一次、第二次北伐另有本库示意图（第61、62条）。许可 CC BY-SA 4.0（SY）。",
+    "belligerents": [
+      "东晋",
+      "前燕（慕容暐），前秦亦观望"
+    ],
+    "commanders": "桓温、袁真；慕容垂、慕容德、慕容评；苻坚亦出兵为援燕之势",
+    "outcome": "温率五万自姑孰出发，至枋头，水道粮运为燕所阻，又闻慕容垂截后，遂烧舟退走，凿井而饮，狼狈逃归，丧师甚众。袁真以梁国降燕。温威望大挫，此后转向废立。",
+    "summary": "太和四年。慕容垂因此功高被忌，后奔秦。",
+    "citation": "《资治通鉴》卷102（太和四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷102_晉紀二十四.txt`）；并参 晋书卷098、卷123慕容垂载记；通鉴卷102",
+    "note": "太和四年。慕容垂因此功高被忌，后奔秦。",
+    "kind": "battle",
+    "image": "/battles/065.jpg",
+    "imageKind": "source",
+    "imageCredit": "[SY，CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Huan_Wen_expeditions.png)",
+    "pins": [
+      {
+        "name": "湖陆",
+        "lon": 116.65,
+        "lat": 35.0,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "枋头",
+        "lon": 114.22,
+        "lat": 35.68,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "仓垣",
+        "lon": 114.55,
+        "lat": 34.82,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          119.44,
+          32.39
+        ],
+        "to": [
+          114.22,
+          35.68
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b066",
+    "year": 370,
+    "dateLabel": "370年（太和五年）",
+    "name": "潞川之战，前秦灭前燕",
+    "place": "晋阳、潞川、邺",
+    "modern": "晋阳、潞川、邺",
+    "lon": 112.55,
+    "lat": 37.87,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "前秦",
+      "前燕"
+    ],
+    "commanders": "王猛、邓羌、杨安；慕容评、慕容暐",
+    "outcome": "王猛克壶关、晋阳，与慕容评相持于潞川。评吝财不恤军，猛火攻破之，遂克邺，俘慕容暐。前燕亡。前秦成为北方最强。",
+    "summary": "太和五年。",
+    "citation": "《资治通鉴》卷102（太和五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷102_晉紀二十四.txt`）；并参 晋书卷113苻坚载记、卷111；通鉴卷102",
+    "note": "太和五年。",
+    "kind": "battle",
+    "image": "/battles/066.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "晋阳",
+        "lon": 112.55,
+        "lat": 37.87,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "潞川",
+        "lon": 113.23,
+        "lat": 36.33,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "邺",
+        "lon": 114.41,
+        "lat": 36.34,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          108.94,
+          34.27
+        ],
+        "to": [
+          112.55,
+          37.87
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          112.55,
+          37.87
+        ],
+        "to": [
+          113.23,
+          36.33
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          113.23,
+          36.33
+        ],
+        "to": [
+          114.41,
+          36.34
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b067",
+    "year": 371,
+    "dateLabel": "371年（咸安元年）",
+    "name": "桓温废海西公，立简文帝",
+    "place": "建康",
+    "modern": "建康",
+    "lon": 118.79,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "桓温以兵力行废立",
+      "司马奕"
+    ],
+    "commanders": "桓温；司马奕（海西公）",
+    "outcome": "温自以枋头丧败，欲立威于朝，废帝为东海王（后降海西公），立会稽王昱。是武装胁迫下的宫廷政变，而非野战。",
+    "summary": "收录以说明权臣以兵柄改易帝位。",
+    "citation": "《资治通鉴》卷103（咸安元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷103_晉紀二十五.txt`）；并参 晋书卷098、卷008海西公纪",
+    "note": "收录以说明权臣以兵柄改易帝位。",
+    "kind": "event",
+    "image": "/battles/067.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b068",
+    "year": 373,
+    "dateLabel": "373年（寧康元年）",
+    "name": "前秦取东晋梁、益",
+    "place": "汉中、成都",
+    "modern": "汉中、成都",
+    "lon": 104.07,
+    "lat": 30.67,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "前秦",
+      "东晋"
+    ],
+    "commanders": "苻坚将杨安、毛当等；晋梁益守吏",
+    "outcome": "桓温既死，秦乘机取梁、益二州，蜀地再失。",
+    "summary": "宁康元年。",
+    "citation": "《资治通鉴》卷103（寧康元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷103_晉紀二十五.txt`）；并参 晋书孝武帝纪、苻坚载记",
+    "note": "宁康元年。",
+    "kind": "battle",
+    "image": "/battles/068.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "成都",
+        "lon": 104.07,
+        "lat": 30.67,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "汉中",
+        "lon": 107.02,
+        "lat": 33.07,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          107.02,
+          33.07
+        ],
+        "to": [
+          104.07,
+          30.67
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b069",
+    "year": 376,
+    "dateLabel": "376年（太元元年）",
+    "name": "前秦灭前凉",
+    "place": "姑臧（今武威）",
+    "modern": "姑臧（今武威）",
+    "lon": 102.64,
+    "lat": 37.93,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "前秦",
+      "前凉张氏"
+    ],
+    "commanders": "苻坚将苟苌、毛盛、梁熙等；张天锡",
+    "outcome": "秦大举西征，张天锡出降，前凉亡。河西入秦。",
+    "summary": "太元元年。",
+    "citation": "《资治通鉴》卷104（太元元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷104_晉紀二十六.txt`）；并参 晋书卷086张轨传（天锡）、卷113；通鉴卷104",
+    "note": "太元元年。",
+    "kind": "battle",
+    "image": "/battles/069.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "武威",
+        "lon": 102.64,
+        "lat": 37.93,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b070",
+    "year": 376,
+    "dateLabel": "376年（太元元年）",
+    "name": "前秦灭代",
+    "place": "云中、盛乐一带",
+    "modern": "云中、盛乐一带",
+    "lon": 111.6,
+    "lat": 40.2,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "前秦",
+      "代（拓跋）"
+    ],
+    "commanders": "苻洛、刘库仁、刘卫辰等；拓跋什翼犍",
+    "outcome": "秦攻代，什翼犍败，部落离散。代亡。后拓跋珪于386年复国为魏。",
+    "summary": "与灭凉同年。",
+    "citation": "《资治通鉴》卷104（太元元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷104_晉紀二十六.txt`）；并参 魏书序纪；晋书苻坚载记；通鉴卷104",
+    "note": "与灭凉同年。",
+    "kind": "battle",
+    "image": "/battles/070.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "云中",
+        "lon": 111.6,
+        "lat": 40.2,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "盛乐",
+        "lon": 111.82,
+        "lat": 40.38,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b071",
+    "year": 378,
+    "dateLabel": "378年（太元三年）",
+    "name": "前秦攻晋彭城、魏兴、淮阴等地",
+    "place": "彭城、淮阴、魏兴、沔北",
+    "modern": "前秦此年分攻彭城、淮阴、魏兴、沔北，本图同框标示数路，不臆补未经编年落实的具体路线。",
+    "lon": 119.03,
+    "lat": 33.62,
+    "uncertain": false,
+    "locusNote": "前秦此年分攻彭城、淮阴、魏兴、沔北，本图同框标示数路，不臆补未经编年落实的具体路线。",
+    "belligerents": [
+      "前秦",
+      "东晋"
+    ],
+    "commanders": "秦将彭超、俱难、韦钟等；晋郝遐、戴遂、毛虎生等",
+    "outcome": "秦在东线、汉水一线全面加压，为攻襄阳作铺垫，晋沿边多失。",
+    "summary": "太元三年。",
+    "citation": "《资治通鉴》卷104（太元三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷104_晉紀二十六.txt`）；并参 通鉴卷104；孝武帝纪",
+    "note": "太元三年。",
+    "kind": "battle",
+    "image": "/battles/071.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "淮阴",
+        "lon": 119.03,
+        "lat": 33.62,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "彭城",
+        "lon": 117.18,
+        "lat": 34.26,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "魏兴",
+        "lon": 108.51,
+        "lat": 32.83,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "沔北",
+        "lon": 112.2,
+        "lat": 32.2,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b072",
+    "year": 378,
+    "dateLabel": "378年春至次年（太元三年）",
+    "name": "襄阳之战",
+    "place": "襄阳",
+    "modern": "襄阳",
+    "lon": 112.14,
+    "lat": 32.01,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "前秦",
+      "东晋"
+    ],
+    "commanders": "苻丕、石越、慕容垂等；晋朱序、桓冲（后援不及）",
+    "outcome": "秦围襄阳经年。朱序固守，其母韩氏亦巡城（‘夫人城’）。后序部将叛，城陷，朱序被俘至秦。汉水要镇入秦。",
+    "summary": "太元三年至四年（379）二月陷。",
+    "citation": "《资治通鉴》卷104（太元三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷104_晉紀二十六.txt`）；并参 晋书朱序传（卷081）、苻坚载记；通鉴卷104",
+    "note": "太元三年至四年（379）二月陷。",
+    "kind": "battle",
+    "image": "/battles/072.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "襄阳",
+        "lon": 112.14,
+        "lat": 32.01,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b073",
+    "year": 379,
+    "dateLabel": "379年（太元四年）",
+    "name": "前秦攻淮南，三阿、盱眙之战，晋军击退俱难、彭超",
+    "place": "盱眙、三阿（今江苏宝应、高邮一带）",
+    "modern": "三阿一般定在今江苏宝应、高邮一带，确切地点有讨论。",
+    "lon": 118.49,
+    "lat": 33.0,
+    "uncertain": true,
+    "locusNote": "三阿一般定在今江苏宝应、高邮一带，确切地点有讨论。",
+    "belligerents": [
+      "前秦",
+      "东晋"
+    ],
+    "commanders": "俱难、彭超；谢玄、田洛、何谦",
+    "outcome": "秦军进至三阿，建康震动。谢玄自广陵救三阿，连战破之，彭超、俱难败走。北府兵初显身手。",
+    "summary": "太元四年。",
+    "citation": "《资治通鉴》卷104（太元四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷104_晉紀二十六.txt`）；并参 晋书谢玄传、通鉴卷104",
+    "note": "太元四年。",
+    "kind": "battle",
+    "image": "/battles/073.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "盱眙",
+        "lon": 118.49,
+        "lat": 33.0,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "三阿",
+        "lon": 119.35,
+        "lat": 33.15,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "宝应",
+        "lon": 119.31,
+        "lat": 33.24,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "高邮",
+        "lon": 119.45,
+        "lat": 32.78,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b074",
+    "year": 383,
+    "dateLabel": "383年五月至七月（太元八年）",
+    "name": "桓冲攻襄阳、沔北、涪城（牵制）",
+    "place": "襄阳、武当、涪城",
+    "modern": "桓冲分攻襄阳、沔北、涪城以为牵制，三地同框，不画未经编年落实的详细进军线。",
+    "lon": 112.14,
+    "lat": 32.01,
+    "uncertain": false,
+    "locusNote": "桓冲分攻襄阳、沔北、涪城以为牵制，三地同框，不画未经编年落实的详细进军线。",
+    "belligerents": [
+      "东晋",
+      "前秦"
+    ],
+    "commanders": "桓冲、桓石虔、杨亮、郭铨；秦慕容垂、苻睿、姚苌、张蚝",
+    "outcome": "冲想在秦大军未集时反攻，互有胜负，终因秦救至而退屯上明。此为淝水大战前的侧翼作战。",
+    "summary": "冲想在秦大军未集时反攻，互有胜负，终因秦救至而退屯上明。此为淝水大战前的侧翼作战。",
+    "citation": "《资治通鉴》卷105（太元八年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷105_晉紀二十七.txt`）；并参 通鉴卷105",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/074.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "襄阳",
+        "lon": 112.14,
+        "lat": 32.01,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "武当",
+        "lon": 111.0,
+        "lat": 32.54,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "涪城",
+        "lon": 104.7,
+        "lat": 31.47,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b075",
+    "year": 383,
+    "dateLabel": "383年八月至九月（太元八年）",
+    "name": "苻坚大举南征，进至项城、颍口",
+    "place": "长安至项城、颍口、寿阳",
+    "modern": "长安至项城、颍口、寿阳",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "前秦",
+      "东晋"
+    ],
+    "commanders": "苻坚、苻融、慕容垂、姚苌、张蚝；晋以谢石、谢玄、谢琰、桓伊拒之",
+    "outcome": "坚发长安，戎卒六十余万、骑二十七万，前后千里。融等先至颍口，克寿阳。建康震恐。",
+    "summary": "兵力数字据通鉴、晋书所记，后人有讨论，但 mobilizaton 规模无疑空前。",
+    "citation": "《资治通鉴》卷105（太元八年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷105_晉紀二十七.txt`）；并参 通鉴卷105；晋书苻坚载记、孝武帝纪",
+    "note": "兵力数字据通鉴、晋书所记，后人有讨论，但 mobilizaton 规模无疑空前。",
+    "kind": "battle",
+    "image": "/battles/075.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "项城",
+        "lon": 114.9,
+        "lat": 33.45,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "颍口",
+        "lon": 116.2,
+        "lat": 32.65,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "寿阳",
+        "lon": 116.78,
+        "lat": 32.57,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          108.94,
+          34.27
+        ],
+        "to": [
+          114.9,
+          33.45
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          114.9,
+          33.45
+        ],
+        "to": [
+          116.78,
+          32.57
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b076",
+    "year": 383,
+    "dateLabel": "383年十月（太元八年）",
+    "name": "洛涧之战",
+    "place": "洛涧（今安徽淮南东、洛河入淮处）",
+    "modern": "洛涧（今安徽淮南东、洛河入淮处）",
+    "lon": 116.95,
+    "lat": 32.64,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋北府兵",
+      "前秦前锋"
+    ],
+    "commanders": "刘牢之；秦梁成等",
+    "outcome": "谢玄遣牢之五千精兵夜袭洛涧，斩梁成，秦军赴水死者甚众。晋军西进，士气始振。",
+    "summary": "淝水决战的前奏。",
+    "citation": "《资治通鉴》卷105（太元八年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷105_晉紀二十七.txt`）；并参 晋书刘牢之传、谢玄传；通鉴卷105",
+    "note": "淝水决战的前奏。",
+    "kind": "battle",
+    "image": "/battles/076.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "洛涧",
+        "lon": 116.95,
+        "lat": 32.64,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "淮",
+        "lon": 118.5,
+        "lat": 33.2,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          116.95,
+          32.64
+        ],
+        "to": [
+          116.78,
+          32.57
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b077",
+    "year": 383,
+    "dateLabel": "383年十月（太元八年）",
+    "name": "淝水之战",
+    "place": "淝水、寿阳城东",
+    "modern": "来源图专绘淝水之战，英文标注。许可 CC BY-SA 4.0（SY）。",
+    "lon": 116.78,
+    "lat": 32.57,
+    "uncertain": false,
+    "locusNote": "来源图专绘淝水之战，英文标注。许可 CC BY-SA 4.0（SY）。",
+    "belligerents": [
+      "东晋",
+      "前秦"
+    ],
+    "commanders": "谢石、谢玄、谢琰、桓伊；苻坚、苻融",
+    "outcome": "晋请秦军稍退以便渡水决战。秦军一退不可复止，朱序在阵后呼‘秦兵败矣’，晋军急击，斩苻融，坚中流矢，大溃。秦众夜遁，闻风声鹤唳皆以为晋兵。北方统一局面由此瓦解。",
+    "summary": "太元八年十月。谢安以镇静调度闻名。",
+    "citation": "《资治通鉴》卷105（太元八年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷105_晉紀二十七.txt`）；并参 通鉴卷105；晋书卷079、卷114",
+    "note": "太元八年十月。谢安以镇静调度闻名。",
+    "kind": "battle",
+    "image": "/battles/077.jpg",
+    "imageKind": "source",
+    "imageCredit": "[SY，CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Battle_of_Fei_River.png)",
+    "pins": [
+      {
+        "name": "寿阳",
+        "lon": 116.78,
+        "lat": 32.57,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "淝水",
+        "lon": 116.9,
+        "lat": 32.55,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          116.78,
+          32.57
+        ],
+        "to": [
+          116.9,
+          32.55
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b078",
+    "year": 384,
+    "dateLabel": "384年（太元九年）",
+    "name": "慕容垂起后燕；慕容泓、冲起西燕；姚苌起后秦",
+    "place": "荥阳、华阴、北地、长安外围",
+    "modern": "慕容垂起于荥阳、慕容泓冲起于华阴、姚苌起于北地，为同年多线起兵，同框定位，不合并为一路。",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "慕容垂起于荥阳、慕容泓冲起于华阴、姚苌起于北地，为同年多线起兵，同框定位，不合并为一路。",
+    "belligerents": [
+      "前秦分裂",
+      "另一方"
+    ],
+    "commanders": "慕容垂、慕容泓、慕容冲、姚苌；苻坚、苻丕",
+    "outcome": "淝水败后，垂至邺，旋自立为燕王（后燕）。泓、冲在关中起兵（西燕）。苌在北地称万年秦王（后秦）。前秦腹心同时崩裂。",
+    "summary": "一年之中三国并起。",
+    "citation": "《资治通鉴》卷105（太元九年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷105_晉紀二十七.txt`）；并参 晋书各载记；通鉴卷105–106",
+    "note": "一年之中三国并起。",
+    "kind": "battle",
+    "image": "/battles/078.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "北地",
+        "lon": 108.98,
+        "lat": 34.9,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "荥阳",
+        "lon": 113.38,
+        "lat": 34.79,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "华阴",
+        "lon": 110.09,
+        "lat": 34.57,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b079",
+    "year": 384,
+    "dateLabel": "384年（太元九年）",
+    "name": "谢玄北伐，复徐、兖、青、司等",
+    "place": "彭城、下邳、黎阳、滑台一带",
+    "modern": "彭城、下邳、黎阳、滑台一带",
+    "lon": 117.18,
+    "lat": 34.26,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋",
+      "前秦残部及新起势力"
+    ],
+    "commanders": "谢玄、刘牢之、桓石民等",
+    "outcome": "晋军乘胜北进，收复徐、兖、青、司、豫诸郡，进至黎阳、滑台。黄河以南一度复入东晋图籍。后因谢安去位、北方新政权林立，不能再进。",
+    "summary": "淝水后最大的成果。",
+    "citation": "《资治通鉴》卷105（太元九年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷105_晉紀二十七.txt`）；并参 晋书谢玄传、孝武帝纪",
+    "note": "淝水后最大的成果。",
+    "kind": "battle",
+    "image": "/battles/079.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "彭城",
+        "lon": 117.18,
+        "lat": 34.26,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "下邳",
+        "lon": 118.01,
+        "lat": 34.34,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "黎阳",
+        "lon": 118.7,
+        "lat": 29.5,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "滑台",
+        "lon": 114.52,
+        "lat": 35.58,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          116.78,
+          32.57
+        ],
+        "to": [
+          117.18,
+          34.26
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          117.18,
+          34.26
+        ],
+        "to": [
+          114.52,
+          35.58
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b080",
+    "year": 384,
+    "dateLabel": "384年（太元九年）",
+    "name": "邺城之战（后燕围苻丕）",
+    "place": "邺",
+    "modern": "邺",
+    "lon": 114.41,
+    "lat": 36.34,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "后燕慕容垂",
+      "前秦苻丕（慕容农等助垂）"
+    ],
+    "commanders": "慕容垂；苻丕；晋刘牢之一度来援丕",
+    "outcome": "垂围邺经年，丕固守，兼有晋军、丁零之变等因素，战局反复。次年丕弃邺走并州。",
+    "summary": "河北易手的关键围城战。",
+    "citation": "《资治通鉴》卷105（太元九年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷105_晉紀二十七.txt`）；并参 晋书卷123；通鉴卷105–106",
+    "note": "河北易手的关键围城战。",
+    "kind": "battle",
+    "image": "/battles/080.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "邺",
+        "lon": 114.41,
+        "lat": 36.34,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b081",
+    "year": 385,
+    "dateLabel": "385年（太元十年）",
+    "name": "西燕攻长安；五将山，苻坚被杀",
+    "place": "长安；五将山",
+    "modern": "五将山地望大致在岐山一带。",
+    "lon": 107.65,
+    "lat": 34.45,
+    "uncertain": true,
+    "locusNote": "五将山地望大致在岐山一带。",
+    "belligerents": [
+      "西燕慕容冲",
+      "前秦苻坚；后秦姚苌"
+    ],
+    "commanders": "慕容冲；苻坚；姚苌",
+    "outcome": "冲入长安。坚出奔五将山，为姚苌所执，被缢杀。前秦中枢灭亡，余部由苻丕、苻登在东、西延续。",
+    "summary": "太元十年。",
+    "citation": "《资治通鉴》卷106（太元十年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷106_晉紀二十八.txt`）；并参 晋书卷114、卷116；通鉴卷106",
+    "note": "太元十年。",
+    "kind": "battle",
+    "image": "/battles/081.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "五将山",
+        "lon": 107.65,
+        "lat": 34.45,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b082",
+    "year": 385,
+    "dateLabel": "385年（太元十年）",
+    "name": "苻丕弃邺，晋、燕、秦再争河北、并州",
+    "place": "邺、晋阳",
+    "modern": "邺、晋阳",
+    "lon": 112.55,
+    "lat": 37.87,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "后燕",
+      "东晋刘牢之、前秦苻丕"
+    ],
+    "commanders": "慕容垂；刘牢之；苻丕",
+    "outcome": "丕走晋阳称帝。牢之曾至邺，旋退。河北大体归后燕。",
+    "summary": "丕走晋阳称帝。牢之曾至邺，旋退。河北大体归后燕。",
+    "citation": "《资治通鉴》卷106（太元十年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷106_晉紀二十八.txt`）；并参 通鉴卷106",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/082.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "晋阳",
+        "lon": 112.55,
+        "lat": 37.87,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "邺",
+        "lon": 114.41,
+        "lat": 36.34,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b083",
+    "year": 386,
+    "dateLabel": "386年（太元十一年）",
+    "name": "拓跋珪复代，改国号魏",
+    "place": "盛乐（内蒙和林格尔一带）",
+    "modern": "盛乐（内蒙和林格尔一带）",
+    "lon": 111.82,
+    "lat": 40.38,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "代/北魏复国（与刘库仁余部等冲突）",
+      "另一方"
+    ],
+    "commanders": "拓跋珪",
+    "outcome": "珪即代王位，改元登国，旋改称魏。北魏历史开始，此后成为后燕的主要对手。",
+    "summary": "收录因其改变北方格局。",
+    "citation": "《资治通鉴》卷106（太元十一年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷106_晉紀二十八.txt`）；并参 魏书序纪/道武帝纪；通鉴卷106",
+    "note": "收录因其改变北方格局。",
+    "kind": "battle",
+    "image": "/battles/083.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "和林格尔",
+        "lon": 111.82,
+        "lat": 40.38,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b084",
+    "year": 386,
+    "dateLabel": "386年（太元十一年）",
+    "name": "西燕东迁，慕容永称帝于长子；苻丕败死",
+    "place": "河东、长子（上党）",
+    "modern": "西燕东迁称帝于长子，与苻丕败死，同属此年河东、上党一带事。",
+    "lon": 113.11,
+    "lat": 36.2,
+    "uncertain": false,
+    "locusNote": "西燕东迁称帝于长子，与苻丕败死，同属此年河东、上党一带事。",
+    "belligerents": [
+      "西燕",
+      "前秦苻丕"
+    ],
+    "commanders": "慕容永；苻丕",
+    "outcome": "西燕不愿久据长安，东还与苻丕争河东，丕败死。永都长子。西燕成为山西的短暂政权。",
+    "summary": "西燕不愿久据长安，东还与苻丕争河东，丕败死。永都长子。西燕成为山西的短暂政权。",
+    "citation": "《资治通鉴》卷106（太元十一年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷106_晉紀二十八.txt`）；并参 通鉴卷106；晋书载记相关",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/084.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "上党",
+        "lon": 113.11,
+        "lat": 36.2,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "河东",
+        "lon": 110.84,
+        "lat": 35.14,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "长子",
+        "lon": 112.88,
+        "lat": 36.12,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b085",
+    "year": 387,
+    "dateLabel": "387年（太元十二年）",
+    "name": "苻登与姚苌秦陇连兵之始",
+    "place": "胡空堡、安定、新平一带",
+    "modern": "胡空堡地望大致在安定、新平一带。",
+    "lon": 107.8,
+    "lat": 35.1,
+    "uncertain": true,
+    "locusNote": "胡空堡地望大致在安定、新平一带。",
+    "belligerents": [
+      "前秦残部苻登",
+      "后秦姚苌"
+    ],
+    "commanders": "苻登、窦冲；姚苌",
+    "outcome": "登收合氏羌，与苌大小数十战，互有胜负，战争持续到394年。",
+    "summary": "以下不逐场罗列每一次堡寨攻守。",
+    "citation": "《资治通鉴》卷107（太元十二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷107_晉紀二十九.txt`）；并参 晋书卷115苻登、卷116姚苌；通鉴卷107",
+    "note": "以下不逐场罗列每一次堡寨攻守。",
+    "kind": "battle",
+    "image": "/battles/085.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "胡空堡",
+        "lon": 107.8,
+        "lat": 35.1,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "安定",
+        "lon": 107.36,
+        "lat": 35.33,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "新平",
+        "lon": 108.08,
+        "lat": 35.03,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b086",
+    "year": 394,
+    "dateLabel": "394年（太元十九年）",
+    "name": "姚兴杀苻登，前秦余绪亡",
+    "place": "马毛山一带",
+    "modern": "马毛山地望大致在安定一带。",
+    "lon": 106.9,
+    "lat": 35.4,
+    "uncertain": true,
+    "locusNote": "马毛山地望大致在安定一带。",
+    "belligerents": [
+      "后秦姚兴",
+      "苻登"
+    ],
+    "commanders": "姚兴；苻登",
+    "outcome": "苌已卒，兴即位，击斩苻登。前秦自苻健以来的政权终结（极少数部曲或仍有称号，已无全国意义）。",
+    "summary": "苌已卒，兴即位，击斩苻登。前秦自苻健以来的政权终结（极少数部曲或仍有称号，已无全国意义）。",
+    "citation": "《资治通鉴》卷108（太元十九年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷108_晉紀三十.txt`）；并参 晋书卷115、卷117；通鉴卷108",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/086.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "马毛山",
+        "lon": 106.9,
+        "lat": 35.4,
+        "side": 0,
+        "uncertain": true
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b087",
+    "year": 394,
+    "dateLabel": "394年（太元十九年）",
+    "name": "后燕灭西燕（台壁、长子）",
+    "place": "台壁、长子",
+    "modern": "台壁地望大致在上党，确切位置有讨论。",
+    "lon": 112.88,
+    "lat": 36.12,
+    "uncertain": true,
+    "locusNote": "台壁地望大致在上党，确切位置有讨论。",
+    "belligerents": [
+      "后燕慕容垂",
+      "西燕慕容永"
+    ],
+    "commanders": "慕容垂、慕容宝、慕容德等；慕容永",
+    "outcome": "垂大举攻永，破台壁，克长子，杀永。西燕亡。后燕一时并有山东、山西之大部。",
+    "summary": "太元十九年。",
+    "citation": "《资治通鉴》卷108（太元十九年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷108_晉紀三十.txt`）；并参 晋书卷123；通鉴卷108",
+    "note": "太元十九年。",
+    "kind": "battle",
+    "image": "/battles/087.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长子",
+        "lon": 112.88,
+        "lat": 36.12,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "台壁",
+        "lon": 113.05,
+        "lat": 36.35,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b088",
+    "year": 395,
+    "dateLabel": "395年冬（太元二十年）",
+    "name": "参合陂之战",
+    "place": "参合陂（今山西阳高/大同东南一带，确切地望有讨论）",
+    "modern": "来源图专绘参合陂之战，英文标注；参合陂确切地望本有讨论。许可 CC BY-SA 4.0（SY）。",
+    "lon": 113.75,
+    "lat": 40.36,
+    "uncertain": true,
+    "locusNote": "来源图专绘参合陂之战，英文标注；参合陂确切地望本有讨论。许可 CC BY-SA 4.0（SY）。",
+    "belligerents": [
+      "北魏拓跋珪",
+      "后燕慕容宝"
+    ],
+    "commanders": "拓跋珪、拓跋遵等；慕容宝、慕容麟、慕容德",
+    "outcome": "宝伐魏，珪示弱北撤，冬日河冰复合，魏骑兵急追，大破燕军于参合陂，坑杀降卒甚众。后燕精锐损失惨重。地望记载略有异说，兹据通鉴。",
+    "summary": "登国十年。次年垂愤而亲征，病卒。",
+    "citation": "《资治通鉴》卷108（太元二十年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷108_晉紀三十.txt`）；并参 通鉴卷108；魏书道武帝纪；晋书慕容宝载记",
+    "note": "登国十年。次年垂愤而亲征，病卒。",
+    "kind": "battle",
+    "image": "/battles/088.jpg",
+    "imageKind": "source",
+    "imageCredit": "[SY，CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Battle_of_Canhe_Slope.jpg)",
+    "pins": [
+      {
+        "name": "参合陂",
+        "lon": 113.75,
+        "lat": 40.36,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "大同",
+        "lon": 113.3,
+        "lat": 40.08,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          114.99,
+          38.52
+        ],
+        "to": [
+          113.75,
+          40.36
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b089",
+    "year": 396,
+    "dateLabel": "396年（太元二十一年）",
+    "name": "慕容垂亲征，卒于归途；魏取晋阳、常山",
+    "place": "平城至参合、平阳、晋阳、常山",
+    "modern": "参合陂地望有讨论；本条为垂亲征及归途病卒后，魏取晋阳、常山，同框示意。",
+    "lon": 111.52,
+    "lat": 36.08,
+    "uncertain": true,
+    "locusNote": "参合陂地望有讨论；本条为垂亲征及归途病卒后，魏取晋阳、常山，同框示意。",
+    "belligerents": [
+      "后燕",
+      "北魏"
+    ],
+    "commanders": "慕容垂；拓跋珪",
+    "outcome": "垂过参合陂见积骸，愤恨，击破魏部分据点，旋病卒。宝即位，魏大举反攻，取并州、晋阳，进逼河北。",
+    "summary": "垂过参合陂见积骸，愤恨，击破魏部分据点，旋病卒。宝即位，魏大举反攻，取并州、晋阳，进逼河北。",
+    "citation": "《资治通鉴》卷108（太元二十一年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷108_晉紀三十.txt`）；并参 通鉴卷108；晋书卷123–124",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/089.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "平阳",
+        "lon": 111.52,
+        "lat": 36.08,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "晋阳",
+        "lon": 112.55,
+        "lat": 37.87,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "平城",
+        "lon": 113.3,
+        "lat": 40.08,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "常山",
+        "lon": 114.4,
+        "lat": 38.15,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          111.52,
+          36.08
+        ],
+        "to": [
+          114.4,
+          38.15
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b090",
+    "year": 397,
+    "dateLabel": "397年（隆安元年）",
+    "name": "中山之战，后燕北迁龙城",
+    "place": "中山（今河北定州）",
+    "modern": "中山（今河北定州）",
+    "lon": 114.99,
+    "lat": 38.52,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "北魏",
+      "后燕"
+    ],
+    "commanders": "拓跋珪；慕容宝、慕容详、慕容麟（内乱）",
+    "outcome": "魏围中山，燕内乱迭起，宝奔龙城。中山后为魏所克。后燕退回辽西，河北转入魏手。同年，河西秃发乌孤称王（南凉），段业据张掖（北凉前身），后凉分裂开始。",
+    "summary": "隆安元年，北方再次大改组。",
+    "citation": "《资治通鉴》卷109（隆安元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷109_晉紀三十一.txt`）；并参 通鉴卷109；魏书；晋书卷124、卷126、卷129",
+    "note": "隆安元年，北方再次大改组。",
+    "kind": "battle",
+    "image": "/battles/090.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "定州",
+        "lon": 114.99,
+        "lat": 38.52,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "河北",
+        "lon": 110.6,
+        "lat": 34.75,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b091",
+    "year": 398,
+    "dateLabel": "398年（隆安二年）",
+    "name": "慕容德南迁滑台，南燕肇始；魏迁都平城",
+    "place": "滑台；平城",
+    "modern": "慕容德南迁滑台（南燕肇始）与魏迁都平城为同年异地之事。",
+    "lon": 114.52,
+    "lat": 35.58,
+    "uncertain": false,
+    "locusNote": "慕容德南迁滑台（南燕肇始）与魏迁都平城为同年异地之事。",
+    "belligerents": [
+      "后燕南支",
+      "北魏、当地守将"
+    ],
+    "commanders": "慕容德；拓跋珪",
+    "outcome": "德自邺南迁滑台，后移广固，是为南燕。珪定都平城，北魏政权中心稳固。",
+    "summary": "德自邺南迁滑台，后移广固，是为南燕。珪定都平城，北魏政权中心稳固。",
+    "citation": "《资治通鉴》卷110（隆安二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷110_晉紀三十二.txt`）；并参 晋书卷127；魏书；通鉴卷110",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/091.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "滑台",
+        "lon": 114.52,
+        "lat": 35.58,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "平城",
+        "lon": 113.3,
+        "lat": 40.08,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b092",
+    "year": 399,
+    "dateLabel": "399年十月（隆安三年）",
+    "name": "孙恩起于会稽",
+    "place": "会稽、吴、吴兴、义兴、临海等",
+    "modern": "会稽、吴、吴兴、义兴、临海等",
+    "lon": 120.58,
+    "lat": 30.0,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "孙恩",
+      "东晋"
+    ],
+    "commanders": "孙恩；晋：谢琰、刘牢之、刘裕等",
+    "outcome": "孙恩以五斗米道背景起兵，东南诸郡响应，杀长吏甚众。朝廷以谢琰、刘牢之讨之，刘裕始以将领显名。恩入海为后路。",
+    "summary": "隆安三年。战事延续至402年。",
+    "citation": "《资治通鉴》卷111（隆安三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷111.txt`）；并参 宋书武帝纪上；晋书卷100孙恩；通鉴卷111",
+    "note": "隆安三年。战事延续至402年。",
+    "kind": "battle",
+    "image": "/battles/092.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "会稽",
+        "lon": 120.58,
+        "lat": 30.0,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "吴兴",
+        "lon": 117.8,
+        "lat": 27.0,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "义兴",
+        "lon": 119.82,
+        "lat": 31.36,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "临海",
+        "lon": 121.13,
+        "lat": 28.86,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "吴",
+        "lon": 120.62,
+        "lat": 31.32,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b093",
+    "year": 400,
+    "dateLabel": "400年（隆安四年）",
+    "name": "谢琰战死；孙恩再入内地",
+    "place": "会稽、上虞一带",
+    "modern": "会稽、上虞一带",
+    "lon": 120.58,
+    "lat": 30.0,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "孙恩",
+      "谢琰"
+    ],
+    "commanders": "孙恩；谢琰（谢安子）",
+    "outcome": "琰兵败被杀，东南再扰。刘牢之、刘裕转战海盐、句章、沪渎等地。同年，李暠在敦煌建立西凉。",
+    "summary": "西凉建国本身不是一场大战，但改变河西政治地图。",
+    "citation": "《资治通鉴》卷111（隆安四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷111.txt`）；并参 晋书谢安传附琰、孙恩传；宋书武帝纪；通鉴卷111",
+    "note": "西凉建国本身不是一场大战，但改变河西政治地图。",
+    "kind": "battle",
+    "image": "/battles/093.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "会稽",
+        "lon": 120.58,
+        "lat": 30.0,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "上虞",
+        "lon": 120.87,
+        "lat": 30.03,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b094",
+    "year": 401,
+    "dateLabel": "401年（隆安五年）",
+    "name": "孙恩攻海盐、丹徒、沪渎；沮渠蒙逊杀段业，北凉易主",
+    "place": "海盐、丹徒、沪渎、郁洲；张掖",
+    "modern": "孙恩攻海盐、丹徒、沪渎为江东事；同年沮渠蒙逊杀段业、北凉易主在张掖，相距极远，本图以江东为主，河西不硬拉入同一比例尺。",
+    "lon": 120.95,
+    "lat": 30.53,
+    "uncertain": false,
+    "locusNote": "孙恩攻海盐、丹徒、沪渎为江东事；同年沮渠蒙逊杀段业、北凉易主在张掖，相距极远，本图以江东为主，河西不硬拉入同一比例尺。",
+    "belligerents": [
+      "孙恩",
+      "刘裕等；沮渠蒙逊、段业"
+    ],
+    "commanders": "刘裕屡破恩；蒙逊杀段业，自称张掖公",
+    "outcome": "恩一度逼近京口、建康，为裕所拒，兵势转衰。河西则北凉政权转入蒙逊之手。",
+    "summary": "两事同岁，战场东西各异。",
+    "citation": "《资治通鉴》卷112（隆安五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷112_晉紀三十四.txt`）；并参 宋书武帝纪上；晋书卷129；通鉴卷112",
+    "note": "两事同岁，战场东西各异。",
+    "kind": "battle",
+    "image": "/battles/094.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "海盐",
+        "lon": 120.95,
+        "lat": 30.53,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "丹徒",
+        "lon": 119.45,
+        "lat": 32.2,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "沪渎",
+        "lon": 121.5,
+        "lat": 31.25,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "郁洲",
+        "lon": 119.35,
+        "lat": 34.75,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "张掖",
+        "lon": 100.45,
+        "lat": 38.93,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b095",
+    "year": 402,
+    "dateLabel": "402年春（元興元年）",
+    "name": "孙恩投海死，卢循继统其众",
+    "place": "临海",
+    "modern": "临海",
+    "lon": 121.13,
+    "lat": 28.86,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "孙恩余部",
+      "另一方"
+    ],
+    "commanders": "孙恩；卢循",
+    "outcome": "恩屡败，在临海投水死。妹夫卢循被推为主，后受桓玄刺史之职而仍寇暴。江东乱事转入卢循阶段。",
+    "summary": "恩屡败，在临海投水死。妹夫卢循被推为主，后受桓玄刺史之职而仍寇暴。江东乱事转入卢循阶段。",
+    "citation": "《资治通鉴》卷112（元興元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷112_晉紀三十四.txt`）；并参 晋书卷100；宋书武帝纪",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/095.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "临海",
+        "lon": 121.13,
+        "lat": 28.86,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b096",
+    "year": 402,
+    "dateLabel": "402年（元興元年）",
+    "name": "桓玄东下，破司马元显，入建康",
+    "place": "江陵至溧洲、建康",
+    "modern": "江陵至溧洲、建康",
+    "lon": 112.18,
+    "lat": 30.35,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "桓玄",
+      "司马元显、刘牢之（先拒后降）"
+    ],
+    "commanders": "桓玄；司马元显；刘牢之、刘裕（劝牢之击玄，不从）",
+    "outcome": "元显西伐，玄反东下。牢之降玄，旋被夺兵，自缢。玄入京师，杀元显，专晋政。",
+    "summary": "元兴元年。",
+    "citation": "《资治通鉴》卷112（元興元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷112_晉紀三十四.txt`）；并参 晋书卷099桓玄、卷084刘牢之；宋书武帝纪；通鉴卷112",
+    "note": "元兴元年。",
+    "kind": "event",
+    "image": "/battles/096.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "江陵",
+        "lon": 112.18,
+        "lat": 30.35,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "溧洲",
+        "lon": 119.05,
+        "lat": 31.65,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          112.18,
+          30.35
+        ],
+        "to": [
+          119.05,
+          31.65
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b097",
+    "year": 403,
+    "dateLabel": "403年（元興二年）",
+    "name": "桓玄篡位，国号楚",
+    "place": "建康",
+    "modern": "建康",
+    "lon": 118.79,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "桓玄",
+      "晋安帝（被废）"
+    ],
+    "commanders": "桓玄；司马德宗",
+    "outcome": "玄称帝，废安帝。江左帝位第一次被权臣公开取代（王敦、桓温未及此）。",
+    "summary": "武装为后盾的禅代，故入编。",
+    "citation": "《资治通鉴》卷113（元興二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷113_晉紀三十五.txt`）；并参 晋书卷099、安帝纪",
+    "note": "武装为后盾的禅代，故入编。",
+    "kind": "event",
+    "image": "/battles/097.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b098",
+    "year": 404,
+    "dateLabel": "404年二月至五月（元興三年）",
+    "name": "刘裕京口起兵，平桓玄",
+    "place": "京口、覆舟山、罗落桥、建康；江陵、峥嵘洲",
+    "modern": "峥嵘洲一般在武昌附近江中，确切洲址不很精确。京口至江陵为连续战事，同框标示。",
+    "lon": 118.8,
+    "lat": 32.07,
+    "uncertain": true,
+    "locusNote": "峥嵘洲一般在武昌附近江中，确切洲址不很精确。京口至江陵为连续战事，同框标示。",
+    "belligerents": [
+      "刘裕",
+      "刘毅、何无忌等、桓楚"
+    ],
+    "commanders": "刘裕、刘毅、何无忌、诸葛长民；桓玄、桓谦、吴甫之、皇甫敷",
+    "outcome": "裕等起于京口、广陵，进至建康，连破玄军于江乘、罗落、覆舟山，玄西走。何无忌、刘毅等再破玄于峥嵘洲，玄为益州都护冯迁所杀。安帝复位（次年正式还都完成交接）。裕从此掌握兵柄。",
+    "summary": "元兴三年。峥嵘洲在今湖北鄂州江上。",
+    "citation": "《资治通鉴》卷113（元興三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷113_晉紀三十五.txt`）；并参 宋书卷1武帝纪上；晋书卷099；通鉴卷113",
+    "note": "元兴三年。峥嵘洲在今湖北鄂州江上。",
+    "kind": "battle",
+    "image": "/battles/098.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "覆舟山",
+        "lon": 118.8,
+        "lat": 32.07,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "罗落桥",
+        "lon": 118.95,
+        "lat": 32.12,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "峥嵘洲",
+        "lon": 114.55,
+        "lat": 30.25,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "江陵",
+        "lon": 112.18,
+        "lat": 30.35,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "京口",
+        "lon": 119.45,
+        "lat": 32.2,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          119.45,
+          32.2
+        ],
+        "to": [
+          118.79,
+          32.06
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          118.79,
+          32.06
+        ],
+        "to": [
+          112.18,
+          30.35
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b099",
+    "year": 405,
+    "dateLabel": "405年（義熙元年）",
+    "name": "谯纵据蜀（谯蜀）",
+    "place": "成都、巴西",
+    "modern": "成都、巴西",
+    "lon": 104.07,
+    "lat": 30.67,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "谯纵",
+      "东晋益州"
+    ],
+    "commanders": "谯纵、侯晖等；晋毛璩部曲",
+    "outcome": "蜀人苦于西征，推谯纵为主，杀毛璩，纵称成都王。晋再失蜀。直到413年才收复。",
+    "summary": "义熙元年前后。",
+    "citation": "《资治通鉴》卷114（義熙元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷114_晉紀三十六.txt`）；并参 晋书安帝纪；通鉴卷114",
+    "note": "义熙元年前后。",
+    "kind": "battle",
+    "image": "/battles/099.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "成都",
+        "lon": 104.07,
+        "lat": 30.67,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "巴西",
+        "lon": 106.0,
+        "lat": 31.56,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b100",
+    "year": 407,
+    "dateLabel": "407年（義熙三年）",
+    "name": "赫连勃勃建夏；冯跋建北燕",
+    "place": "高平、朔方（夏）；和龙/龙城（北燕）",
+    "modern": "赫连勃勃建夏于朔方、高平一带，冯跋建北燕于龙城，为同年异地建国，同框仅作定位。",
+    "lon": 116.3,
+    "lat": 35.4,
+    "uncertain": false,
+    "locusNote": "赫连勃勃建夏于朔方、高平一带，冯跋建北燕于龙城，为同年异地建国，同框仅作定位。",
+    "belligerents": [
+      "后秦叛将赫连勃勃；后燕主政者冯跋",
+      "另一方"
+    ],
+    "commanders": "赫连勃勃（刘勃勃）；冯跋（杀慕容熙一系而立）",
+    "outcome": "勃勃背姚兴自立，国号夏，后筑统万城。冯跋在辽西建立北燕，后燕正式结束。十六国后期格局再变。",
+    "summary": "建国立国事件，伴随武装，但不是单一会战。",
+    "citation": "《资治通鉴》卷114（義熙三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷114_晉紀三十六.txt`）；并参 晋书卷130、卷125；通鉴卷114",
+    "note": "建国立国事件，伴随武装，但不是单一会战。",
+    "kind": "event",
+    "image": "/battles/100.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "高平",
+        "lon": 116.3,
+        "lat": 35.4,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "龙城",
+        "lon": 120.45,
+        "lat": 41.58,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "朔方",
+        "lon": 108.87,
+        "lat": 37.99,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b101",
+    "year": 409,
+    "dateLabel": "409年四月至次年二月（義熙五年）",
+    "name": "刘裕灭南燕（临朐、广固）",
+    "place": "临朐、广固（今青州）",
+    "modern": "临朐、广固（今青州）",
+    "lon": 118.48,
+    "lat": 36.7,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋刘裕",
+      "南燕慕容超"
+    ],
+    "commanders": "刘裕、刘藩、孟龙符等；慕容超、公孙五楼、贺赖卢",
+    "outcome": "裕自建康北伐，过大岘，败燕军于临朐，进围广固，至义熙六年二月克城，斩超，南燕亡。是东晋后期第一次彻底灭掉一个十六国政权。",
+    "summary": "义熙五年至六年。围城甚久，城陷后杀戮亦重。",
+    "citation": "《资治通鉴》卷115（義熙五年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷115_晉紀三十七.txt`）；并参 宋书武帝纪；晋书卷128慕容超；通鉴卷115",
+    "note": "义熙五年至六年。围城甚久，城陷后杀戮亦重。",
+    "kind": "battle",
+    "image": "/battles/101.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "青州",
+        "lon": 118.48,
+        "lat": 36.7,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "临朐",
+        "lon": 118.54,
+        "lat": 36.51,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          119.45,
+          32.2
+        ],
+        "to": [
+          118.54,
+          36.51
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          118.54,
+          36.51
+        ],
+        "to": [
+          118.48,
+          36.7
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b102",
+    "year": 410,
+    "dateLabel": "410年春夏（義熙六年）",
+    "name": "卢循、徐道覆北上，桑落洲之战",
+    "place": "江州桑落洲（今九江附近）、豫章至建康外围",
+    "modern": "桑落洲一般在今九江附近江中，确切洲址不很精确。",
+    "lon": 116.2,
+    "lat": 29.75,
+    "uncertain": true,
+    "locusNote": "桑落洲一般在今九江附近江中，确切洲址不很精确。",
+    "belligerents": [
+      "卢循",
+      "徐道覆、东晋"
+    ],
+    "commanders": "卢循、徐道覆；何无忌战死，刘毅大败于桑落洲；刘裕自南燕还救",
+    "outcome": "循等乘裕在北，顺江东下，破江州，杀何无忌，大败刘毅，进至淮口、石头附近，建康危急。裕兼程还都，布防拒之。",
+    "summary": "义熙六年，东晋都城再次面临海寇/流民军的最大威胁。",
+    "citation": "《资治通鉴》卷115（義熙六年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷115_晉紀三十七.txt`）；并参 宋书武帝纪；晋书卷100卢循；通鉴卷115",
+    "note": "义熙六年，东晋都城再次面临海寇/流民军的最大威胁。",
+    "kind": "battle",
+    "image": "/battles/102.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "桑落洲",
+        "lon": 116.2,
+        "lat": 29.75,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "九江",
+        "lon": 116.0,
+        "lat": 29.73,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "豫章",
+        "lon": 115.86,
+        "lat": 28.68,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "江州",
+        "lon": 106.55,
+        "lat": 29.56,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          113.26,
+          23.13
+        ],
+        "to": [
+          116.2,
+          29.75
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          116.2,
+          29.75
+        ],
+        "to": [
+          118.79,
+          32.06
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b103",
+    "year": 410,
+    "dateLabel": "410年秋冬至411年春（義熙六年）",
+    "name": "雷池、左里之战，卢循败死",
+    "place": "雷池（安徽望江）、左里（鄱阳湖口一带）；交州",
+    "modern": "左里一般指定鄱阳湖口一带，确切位置有讨论。卢循最终败死于交州，距此甚远，本图以江州战场为主，不把交州拉入同一比例尺。",
+    "lon": 116.69,
+    "lat": 30.12,
+    "uncertain": true,
+    "locusNote": "左里一般指定鄱阳湖口一带，确切位置有讨论。卢循最终败死于交州，距此甚远，本图以江州战场为主，不把交州拉入同一比例尺。",
+    "belligerents": [
+      "东晋刘裕",
+      "卢循、徐道覆"
+    ],
+    "commanders": "刘裕、孙处、杜慧度等；卢循、徐道覆",
+    "outcome": "裕在雷池一带击循，循走，再大破之于左里。徐道覆败死。循南奔交州，义熙七年为杜慧度所破，投水死。孙恩、卢循之乱彻底结束。",
+    "summary": "裕在雷池一带击循，循走，再大破之于左里。徐道覆败死。循南奔交州，义熙七年为杜慧度所破，投水死。孙恩、卢循之乱彻底结束。",
+    "citation": "《资治通鉴》卷115（義熙六年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷115_晉紀三十七.txt`）；并参 宋书武帝纪；通鉴卷115–116",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/103.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "雷池",
+        "lon": 116.69,
+        "lat": 30.12,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "左里",
+        "lon": 116.15,
+        "lat": 29.55,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "交州",
+        "lon": 105.85,
+        "lat": 21.03,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "鄱阳",
+        "lon": 116.68,
+        "lat": 29.0,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b104",
+    "year": 412,
+    "dateLabel": "412年（義熙八年）",
+    "name": "刘裕攻杀刘毅（江陵）",
+    "place": "江陵",
+    "modern": "江陵",
+    "lon": 112.18,
+    "lat": 30.35,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "刘裕",
+      "刘毅"
+    ],
+    "commanders": "王镇恶、蒯恩等受裕遣；刘毅",
+    "outcome": "裕与毅共功而相忌，毅据荆州。裕遣王镇恶袭江陵，毅败自杀。裕进一步消除内部对手。",
+    "summary": "内战。",
+    "citation": "《资治通鉴》卷116（義熙八年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷116_晉紀三十八.txt`）；并参 宋书武帝纪；通鉴卷116",
+    "note": "内战。",
+    "kind": "battle",
+    "image": "/battles/104.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "江陵",
+        "lon": 112.18,
+        "lat": 30.35,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b105",
+    "year": 413,
+    "dateLabel": "413年（義熙九年）",
+    "name": "朱龄石入蜀，灭谯纵",
+    "place": "彭模、成都",
+    "modern": "彭模、成都",
+    "lon": 104.07,
+    "lat": 30.67,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋",
+      "谯蜀"
+    ],
+    "commanders": "朱龄石、藏熹、刘钟；谯纵",
+    "outcome": "裕精心规划水路，龄石出其不意至成都，谯纵走死，蜀平。东晋再有益州。",
+    "summary": "义熙九年。或与桓温灭汉进军路线对照。",
+    "citation": "《资治通鉴》卷116（義熙九年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷116_晉紀三十八.txt`）；并参 宋书武帝纪；通鉴卷116",
+    "note": "义熙九年。或与桓温灭汉进军路线对照。",
+    "kind": "battle",
+    "image": "/battles/105.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "成都",
+        "lon": 104.07,
+        "lat": 30.67,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "彭模",
+        "lon": 104.15,
+        "lat": 29.55,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          118.79,
+          32.06
+        ],
+        "to": [
+          104.15,
+          29.55
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          104.15,
+          29.55
+        ],
+        "to": [
+          104.07,
+          30.67
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b106",
+    "year": 414,
+    "dateLabel": "414年（義熙十年）",
+    "name": "西秦灭南凉",
+    "place": "乐都",
+    "modern": "西秦灭南凉，编年地点在乐都；西秦中心在陇西勇士川一带，仅作背景标注。",
+    "lon": 102.4,
+    "lat": 36.48,
+    "uncertain": false,
+    "locusNote": "西秦灭南凉，编年地点在乐都；西秦中心在陇西勇士川一带，仅作背景标注。",
+    "belligerents": [
+      "西秦乞伏炽磐",
+      "南凉秃发傉檀"
+    ],
+    "commanders": "乞伏炽磐；秃发傉檀",
+    "outcome": "炽磐袭乐都，傉檀降，后被杀。南凉亡。河湟归西秦。",
+    "summary": "义熙十年。",
+    "citation": "《资治通鉴》卷116（義熙十年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷116_晉紀三十八.txt`）；并参 晋书卷126、卷125；通鉴卷116",
+    "note": "义熙十年。",
+    "kind": "battle",
+    "image": "/battles/106.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "乐都",
+        "lon": 102.4,
+        "lat": 36.48,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b107",
+    "year": 415,
+    "dateLabel": "415年（義熙十一年）",
+    "name": "刘裕讨司马休之、鲁宗之",
+    "place": "江陵、襄阳",
+    "modern": "江陵、襄阳",
+    "lon": 112.18,
+    "lat": 30.35,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "刘裕",
+      "晋宗室司马休之及鲁宗之"
+    ],
+    "commanders": "刘裕、徐逵之（败死）、蒯恩；司马休之、鲁宗之奔后秦",
+    "outcome": "裕攻荆、襄不服的宗室镇将，休之等败奔姚泓。裕完全控制长江上流。",
+    "summary": "义熙十一年。",
+    "citation": "《资治通鉴》卷117（義熙十一年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷117_晉紀三十九.txt`）；并参 宋书武帝纪；通鉴卷117",
+    "note": "义熙十一年。",
+    "kind": "battle",
+    "image": "/battles/107.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "江陵",
+        "lon": 112.18,
+        "lat": 30.35,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "襄阳",
+        "lon": 112.14,
+        "lat": 32.01,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b108",
+    "year": 416,
+    "dateLabel": "416年秋至冬（義熙十二年）",
+    "name": "刘裕北伐后秦，收复洛阳",
+    "place": "淮、泗至许昌、洛阳",
+    "modern": "来源图为刘裕北伐合图（灭南燕、后秦及与北魏的相关进军），不单是收复洛阳一役。许可 CC BY-SA 4.0（SY）。",
+    "lon": 112.454,
+    "lat": 34.619,
+    "uncertain": false,
+    "locusNote": "来源图为刘裕北伐合图（灭南燕、后秦及与北魏的相关进军），不单是收复洛阳一役。许可 CC BY-SA 4.0（SY）。",
+    "belligerents": [
+      "东晋",
+      "后秦"
+    ],
+    "commanders": "刘裕、王镇恶、檀道济、沈林子等；姚泓将姚洸等",
+    "outcome": "裕以舟师、步骑分道北进，后秦洛阳守将降。晋再次据有洛阳，修复晋室诸陵。",
+    "summary": "义熙十二年。",
+    "citation": "《资治通鉴》卷117（義熙十二年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷117_晉紀三十九.txt`）；并参 宋书武帝纪；晋书卷119姚泓载记；通鉴卷117",
+    "note": "义熙十二年。",
+    "kind": "battle",
+    "image": "/battles/108.jpg",
+    "imageKind": "source",
+    "imageCredit": "[SY，CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Liu_Yu_expeditions.png)",
+    "pins": [
+      {
+        "name": "洛阳",
+        "lon": 112.454,
+        "lat": 34.619,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "许昌",
+        "lon": 113.85,
+        "lat": 34.04,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "泗",
+        "lon": 117.2,
+        "lat": 34.0,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "淮",
+        "lon": 118.5,
+        "lat": 33.2,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          117.18,
+          34.26
+        ],
+        "to": [
+          113.85,
+          34.04
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          113.85,
+          34.04
+        ],
+        "to": [
+          112.454,
+          34.619
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b109",
+    "year": 417,
+    "dateLabel": "417年（義熙十三年）",
+    "name": "潼关、长安之战，后秦亡",
+    "place": "潼关、渭水、长安",
+    "modern": "潼关、渭水、长安",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "东晋",
+      "后秦"
+    ],
+    "commanders": "王镇恶、沈田子、沈林子、刘裕；姚泓、姚绍",
+    "outcome": "王镇恶自河入渭，力战至长安。姚泓出降，后秦亡。裕入长安，收其彝器。这是东晋最后一次也是最深入的一次关中征服。",
+    "summary": "义熙十三年。",
+    "citation": "《资治通鉴》卷118（義熙十三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷118_晉紀四十.txt`）；并参 宋书武帝纪；晋书卷119；通鉴卷118",
+    "note": "义熙十三年。",
+    "kind": "battle",
+    "image": "/battles/109.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "潼关",
+        "lon": 110.25,
+        "lat": 34.5,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "渭水",
+        "lon": 109.1,
+        "lat": 34.35,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          112.454,
+          34.619
+        ],
+        "to": [
+          110.25,
+          34.5
+        ],
+        "side": 0
+      },
+      {
+        "from": [
+          110.25,
+          34.5
+        ],
+        "to": [
+          108.94,
+          34.27
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b110",
+    "year": 418,
+    "dateLabel": "418年（義熙十四年）",
+    "name": "关中内讧与青泥之战，夏取长安",
+    "place": "青泥、灞上、长安",
+    "modern": "青泥即蓝田一带，战场范围依史书，位置大致。",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": true,
+    "locusNote": "青泥即蓝田一带，战场范围依史书，位置大致。",
+    "belligerents": [
+      "夏赫连勃勃",
+      "东晋留守关中诸将"
+    ],
+    "commanders": "赫连勃勃、赫连璜、王买德；晋刘义真、沈田子、王镇恶（自相残杀）、傅弘之、朱龄石",
+    "outcome": "裕东还，留幼子义真与诸将。沈田子杀王镇恶，军心乱。勃勃来攻，青泥等战晋军大败，义真逃归，朱龄石等死。夏取长安。东晋得关中仅一年而复失。",
+    "summary": "义熙十四年。青泥在蓝田南。",
+    "citation": "《资治通鉴》卷118（義熙十四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷118_晉紀四十.txt`）；并参 宋书武帝纪；晋书卷130；通鉴卷118",
+    "note": "义熙十四年。青泥在蓝田南。",
+    "kind": "battle",
+    "image": "/battles/110.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": true
+      },
+      {
+        "name": "灞上",
+        "lon": 109.06,
+        "lat": 34.27,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "青泥",
+        "lon": 109.32,
+        "lat": 34.15,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          109.32,
+          34.15
+        ],
+        "to": [
+          108.94,
+          34.27
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b111",
+    "year": 419,
+    "dateLabel": "419年（元熙元年）",
+    "name": "夏据长安后的关中；晋、魏在河南的对峙",
+    "place": "长安；河东、河南",
+    "modern": "夏据长安后的关中，与晋、魏在河东、河南的对峙，分处两区，同框示意。",
+    "lon": 108.94,
+    "lat": 34.27,
+    "uncertain": false,
+    "locusNote": "夏据长安后的关中，与晋、魏在河东、河南的对峙，分处两区，同框示意。",
+    "belligerents": [
+      "夏；东晋；北魏拓跋嗣",
+      "另一方"
+    ],
+    "commanders": "赫连勃勃；刘裕在建康；拓跋嗣争河南据点",
+    "outcome": "勃勃在长安行杀戮，后还统万。晋在关中已无据点。北魏则在黄河沿岸与晋争夺滑台等地，大战多在420年刘裕受禅前后，详见《通鉴》宋纪，本编年以晋纪下限为419年。",
+    "summary": "晋纪止于元熙元年（419）。",
+    "citation": "《资治通鉴》卷118（元熙元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷118_晉紀四十.txt`）；并参 通鉴卷118；魏书明元帝纪",
+    "note": "晋纪止于元熙元年（419）。",
+    "kind": "battle",
+    "image": "/battles/111.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "长安",
+        "lon": 108.94,
+        "lat": 34.27,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "河东",
+        "lon": 110.84,
+        "lat": 35.14,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b112",
+    "year": 420,
+    "dateLabel": "420年六月",
+    "name": "刘裕受禅，东晋灭亡（附记）",
+    "place": "建康",
+    "modern": "建康",
+    "lon": 118.79,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "刘裕",
+      "晋恭帝（禅让）"
+    ],
+    "commanders": "刘裕；司马德文",
+    "outcome": "裕废恭帝，即宋帝位，东晋亡。此事在《通鉴》已入宋纪，本库晋纪只到元熙元年。附录于此，以标两晋下限。不是一场战役，但是这一时期武装权臣改朝换代的终点。",
+    "summary": "公元420年。此前一年为元熙元年。",
+    "citation": "《资治通鉴》已入宋纪，本库晋纪未收此年。；并参 宋书武帝纪；《通鉴》宋纪（本库未收）",
+    "note": "公元420年。此前一年为元熙元年。",
+    "kind": "event",
+    "image": "/battles/112.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b113",
+    "year": 385,
+    "dateLabel": "385年（太元十年）",
+    "name": "乞伏国仁建西秦",
+    "place": "勇士川（陇西）",
+    "modern": "勇士川（陇西）",
+    "lon": 104.05,
+    "lat": 35.95,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "乞伏部自立（前秦瓦解背景）",
+      "另一方"
+    ],
+    "commanders": "乞伏国仁",
+    "outcome": "国仁在陇西称大单于，西秦之始。其后乾归、炽磐与后秦、南凉、北凉反复攻战。",
+    "summary": "与五将山同年，故系于此，便于按地区检索。",
+    "citation": "《资治通鉴》卷106（太元十年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷106_晉紀二十八.txt`）；并参 晋书卷125",
+    "note": "与五将山同年，故系于此，便于按地区检索。",
+    "kind": "event",
+    "image": "/battles/113.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "勇士川",
+        "lon": 104.05,
+        "lat": 35.95,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "陇西",
+        "lon": 104.63,
+        "lat": 35.0,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b114",
+    "year": 386,
+    "dateLabel": "386年（太元十一年）",
+    "name": "吕光自西域还，据凉州（后凉之始）",
+    "place": "高昌至姑臧",
+    "modern": "高昌至姑臧",
+    "lon": 102.64,
+    "lat": 37.93,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "吕光",
+      "凉州刺史梁熙等"
+    ],
+    "commanders": "吕光；梁熙、杨翰",
+    "outcome": "光本受苻坚命伐西域，破龟兹，因中原已乱，还据姑臧，称酒泉公，后称三河王、天王，是为后凉。鸠摩罗什亦在此时被光带回河西。",
+    "summary": "光本受苻坚命伐西域，破龟兹，因中原已乱，还据姑臧，称酒泉公，后称三河王、天王，是为后凉。鸠摩罗什亦在此时被光带回河西。",
+    "citation": "《资治通鉴》卷106（太元十一年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷106_晉紀二十八.txt`）；并参 晋书卷122吕光载记",
+    "note": "",
+    "kind": "battle",
+    "image": "/battles/114.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "姑臧",
+        "lon": 102.64,
+        "lat": 37.93,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "高昌",
+        "lon": 115.2,
+        "lat": 27.3,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": [
+      {
+        "from": [
+          115.2,
+          27.3
+        ],
+        "to": [
+          102.64,
+          37.93
+        ],
+        "side": 0
+      }
+    ]
+  },
+  {
+    "id": "b115",
+    "year": 397,
+    "dateLabel": "397年（隆安元年）",
+    "name": "后凉分裂：南凉、北凉兴起",
+    "place": "西平、乐都；张掖、建康（河西）",
+    "modern": "南凉起于西平、乐都，北凉起于张掖、河西建康，为河西同时分裂，同框标示。河西建康与江左建康同名异地。",
+    "lon": 118.79,
+    "lat": 32.06,
+    "uncertain": false,
+    "locusNote": "南凉起于西平、乐都，北凉起于张掖、河西建康，为河西同时分裂，同框标示。河西建康与江左建康同名异地。",
+    "belligerents": [
+      "秃发乌孤",
+      "段业（沮渠氏）、吕氏后凉"
+    ],
+    "commanders": "秃发乌孤；段业、沮渠男成、沮渠蒙逊；吕光、吕纂",
+    "outcome": "后凉衰乱，乌孤称西平王（南凉），段业称建康公（北凉前身）。河西进入数国并立。",
+    "summary": "与中山之战同一年，战场在西。",
+    "citation": "《资治通鉴》卷109（隆安元年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷109_晉紀三十一.txt`）；并参 晋书卷122、126、129；通鉴卷109",
+    "note": "与中山之战同一年，战场在西。",
+    "kind": "battle",
+    "image": "/battles/115.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "建康",
+        "lon": 118.79,
+        "lat": 32.06,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "张掖",
+        "lon": 100.45,
+        "lat": 38.93,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "乐都",
+        "lon": 102.4,
+        "lat": 36.48,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "西平",
+        "lon": 101.77,
+        "lat": 36.62,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b116",
+    "year": 400,
+    "dateLabel": "400年（隆安四年）",
+    "name": "李暠建西凉于敦煌",
+    "place": "敦煌、酒泉",
+    "modern": "敦煌、酒泉",
+    "lon": 94.66,
+    "lat": 40.14,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "李暠",
+      "北凉压力下的自保"
+    ],
+    "commanders": "李暠",
+    "outcome": "暠由敦煌太守自立为凉公，后迁酒泉，是为西凉。与北凉长期对峙，其灭亡在421年，已超出本编年下限，仅附件说明。",
+    "summary": "暠由敦煌太守自立为凉公，后迁酒泉，是为西凉。与北凉长期对峙，其灭亡在421年，已超出本编年下限，仅附件说明。",
+    "citation": "《资治通鉴》卷111（隆安四年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷111.txt`）；并参 晋书卷087凉武昭王传",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/116.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "敦煌",
+        "lon": 94.66,
+        "lat": 40.14,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "酒泉",
+        "lon": 98.49,
+        "lat": 39.73,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b117",
+    "year": 410,
+    "dateLabel": "410年（義熙六年）",
+    "name": "南凉、北凉、西秦在河西的互相攻伐（择要）",
+    "place": "乐都、姑臧、广武一带",
+    "modern": "南凉、北凉、西秦在河西互相攻伐，本条为概括，只标主要城邑，不臆补每一次争城路线。",
+    "lon": 102.64,
+    "lat": 37.93,
+    "uncertain": false,
+    "locusNote": "南凉、北凉、西秦在河西互相攻伐，本条为概括，只标主要城邑，不臆补每一次争城路线。",
+    "belligerents": [
+      "南凉",
+      "北凉、西秦"
+    ],
+    "commanders": "秃发傉檀、沮渠蒙逊、乞伏炽磐",
+    "outcome": "傉檀一度入姑臧，又被迫退出，三国之间夺城夺人，岁无宁日。至414年西秦灭南凉，417年后秦亡后又有新的变动。此处不逐城罗列。",
+    "summary": "收录标准：作为河西战场的概括条，细节见通鉴各年。",
+    "citation": "《资治通鉴》卷115（義熙六年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷115_晉紀三十七.txt`）；并参 晋书卷126、129、125",
+    "note": "收录标准：作为河西战场的概括条，细节见通鉴各年。",
+    "kind": "battle",
+    "image": "/battles/117.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "姑臧",
+        "lon": 102.64,
+        "lat": 37.93,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "乐都",
+        "lon": 102.4,
+        "lat": 36.48,
+        "side": 1,
+        "uncertain": false
+      },
+      {
+        "name": "广武",
+        "lon": 112.96,
+        "lat": 39.07,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  },
+  {
+    "id": "b118",
+    "year": 417,
+    "dateLabel": "417年（義熙十三年）",
+    "name": "西凉李暠卒，李歆嗣；北凉继续东侵",
+    "place": "酒泉、敦煌",
+    "modern": "酒泉、敦煌",
+    "lon": 94.66,
+    "lat": 40.14,
+    "uncertain": false,
+    "locusNote": "",
+    "belligerents": [
+      "西凉",
+      "北凉"
+    ],
+    "commanders": "李歆；沮渠蒙逊",
+    "outcome": "暠卒于义熙十三年。歆对蒙逊作战，多次失利，为421年西凉灭亡埋下伏笔（时已入刘宋）。",
+    "summary": "暠卒于义熙十三年。歆对蒙逊作战，多次失利，为421年西凉灭亡埋下伏笔（时已入刘宋）。",
+    "citation": "《资治通鉴》卷118（義熙十三年，本库 `02-编年/资治通鉴_晋纪/资治通鉴_卷118_晉紀四十.txt`）；并参 晋书卷087",
+    "note": "",
+    "kind": "event",
+    "image": "/battles/118.jpg",
+    "imageKind": "schematic",
+    "imageCredit": "本库据编年绘制（示意图，非当时原图）",
+    "pins": [
+      {
+        "name": "敦煌",
+        "lon": 94.66,
+        "lat": 40.14,
+        "side": 0,
+        "uncertain": false
+      },
+      {
+        "name": "酒泉",
+        "lon": 98.49,
+        "lat": 39.73,
+        "side": 1,
+        "uncertain": false
+      }
+    ],
+    "arrows": []
+  }
+]
