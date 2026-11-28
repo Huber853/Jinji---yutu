@@ -4,7 +4,7 @@
  * because more than ten regimes can exist in one year (about 407–414):
  * 南燕 with 西凉, 北燕 with 南凉, 谯蜀 with 后燕.
  * Neighbors stay on one neutral ink so they do not spend a categorical slot.
- * Fills are saturated enough to read on the muted basemap (#d5d1c8).
+ * Fills are saturated enough to read on the warm paper basemap (#ead9b8).
  */
 export const REGIME_PALETTE = [
   "#1f4e9a",

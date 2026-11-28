@@ -182,7 +182,7 @@ function Hydro({ year, enabled }: { year: number; enabled: boolean }) {
           key={`lakes-${year < 317 ? "yunmeng" : "dry"}`}
           data={lakeData}
           interactive={false}
-          style={() => ({ color: "#9aada8", weight: 0.5, fillColor: "#c5d0cc", fillOpacity: 0.4 })}
+          style={() => ({ color: "#a9bfb6", weight: 0.5, fillColor: "#d7e4da", fillOpacity: 0.45 })}
         />
       )}
       {riverData && (
@@ -192,7 +192,7 @@ function Hydro({ year, enabled }: { year: number; enabled: boolean }) {
           interactive={false}
           style={(feature) => {
             const rank = Number((feature?.properties as { rank?: number } | null)?.rank ?? 4);
-            return { color: "#e7eeed", weight: rank <= 1 ? 3 : 1.1, opacity: 0.65 };
+            return { color: "#e7f2ec", weight: rank <= 1 ? 3 : 1.1, opacity: 0.7 };
           }}
         />
       )}
@@ -281,7 +281,7 @@ function SnapshotLayers({ snap, layers, hoverTitle, selection, onHover, onSelect
                 color: hot ? "#1c140e" : core ? "#3a3228" : "#6a6258",
                 weight: hot ? 2.2 : core ? 0.9 : 0.45,
                 fillColor: regimeColor(props.title),
-                fillOpacity: hot ? 0.74 : dim ? 0.32 : core ? 0.55 : 0.24,
+                fillOpacity: hot ? 0.74 : dim ? 0.34 : core ? 0.62 : 0.22,
               };
             }}
             onHover={onHover}
@@ -1045,7 +1045,7 @@ function Situation({ battle }: { battle: Battle }) {
               color: pin.side === 0 ? a : b,
               weight: 2,
               dashArray: pin.uncertain ? "3 2" : undefined,
-              fillColor: "#f4f1ea",
+              fillColor: "#fbf6ea",
               fillOpacity: 0.95,
             }}
           >

@@ -1,10 +1,10 @@
 :root {
   --ink: #1c1915;
   --ink-soft: #3f382f;
-  --paper: #f4f1ea;
-  --paper-sink: #ebe6dc;
-  --line: #cfc6b8;
-  --basemap: #d5d1c8;
+  --paper: #fbf6ea;
+  --paper-sink: #f3e8d2;
+  --line: #ddcbae;
+  --basemap: #ead9b8;
   --focus: #0b3a82;
   --space-1: 4px;
   --space-2: 8px;
@@ -282,7 +282,7 @@ a { color: #6d221c; }
   height: 100%;
   width: 100%;
   background-color: var(--basemap);
-  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0) 40%);
+  background-image: linear-gradient(180deg, rgba(255, 248, 230, 0.42), rgba(255, 244, 214, 0) 46%);
   font-family: inherit;
 }
 .map-error {
@@ -302,7 +302,7 @@ a { color: #6d221c; }
   transform: translate(-50%, -50%);
   white-space: nowrap;
   color: var(--ink);
-  text-shadow: 0 0 3px #f4f1ea, 0 0 3px #f4f1ea, 0 1px 0 #f4f1ea;
+  text-shadow: 0 0 3px #f6edd4, 0 0 3px #f6edd4, 0 1px 0 #f6edd4;
   pointer-events: none;
 }
 .map-label.regime span, .map-label.capital span { font-size: 15px; font-weight: 700; letter-spacing: 0.06em; }
