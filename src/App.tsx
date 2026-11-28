@@ -441,6 +441,94 @@ export function App() {
               出处
             </button>
           </nav>
+          <aside className="colophon" aria-label="年份">
+            <div className="year-block">
+              <p className="year-figure">
+                <span className="year-prefix">公元</span>
+                <span className="year-num">{year}</span>
+                <span className="year-unit">年</span>
+              </p>
+              <p className="era-name">{eraLabel(year)}</p>
+            </div>
+            <p className="situation">{phase.caption}</p>
+            <div className="play-group" role="group" aria-label="播放">
+              <button type="button" onClick={() => setYear((current) => Math.max(265, current - 1))} aria-label="上一年">
+                上一年
+              </button>
+              <button type="button" className={playing ? "on" : ""} aria-pressed={playing} onClick={() => setPlaying((value) => !value)}>
+                {playing ? "暂停" : "播放"}
+              </button>
+              <button type="button" onClick={() => setYear((current) => Math.min(420, current + 1))} aria-label="下一年">
+                下一年
+              </button>
+              {SPEEDS.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  className={speed === item.id ? "on" : ""}
+                  aria-pressed={speed === item.id}
+                  onClick={() => setSpeed(item.id)}
+                >
+                  {item.label}
+                </button>
+              ))}
+              <details className="stories">
+                <summary>纪事</summary>
+                <div className="stories-pop">
+                  {STORIES.map((item) => (
+                    <button
+                      key={item.id}
+                      type="button"
+                      className={story === item.id ? "on" : ""}
+                      onClick={() => {
+                        setPlaying(false);
+                        setStory(item.id);
+                        setStoryStep(0);
+                      }}
+                    >
+                      {item.title}
+                    </button>
+                  ))}
+                </div>
+              </details>
+            </div>
+            <div className="band-wrap">
+              <div className="era-bands" role="listbox" aria-label="时期">
+                {ERA_BANDS.map((band) => {
+                  const current = year >= band.from && year <= band.to;
+                  return (
+                    <button
+                      key={band.short}
+                      type="button"
+                      role="option"
+                      aria-selected={current}
+                      className={current ? "is-now" : ""}
+                      style={{ flexGrow: band.to - band.from + 1, ["--band" as string]: band.band }}
+                      title={`${band.from}–${band.to} ${band.label}`}
+                      onClick={() => setYear(band.from)}
+                    >
+                      <span>{band.short}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="era-current">
+                {ERA_BANDS.find((band) => year >= band.from && year <= band.to)?.label}
+              </p>
+              <input
+                type="range"
+                min={265}
+                max={420}
+                value={year}
+                aria-label="年份"
+                aria-valuetext={`公元${year}年 ${eraLabel(year)}`}
+                onChange={(event) => setYear(Number(event.target.value))}
+              />
+            </div>
+            <p className="sr-only" aria-live="polite">
+              公元{year}年。{eraLabel(year)}。{phase.caption}
+            </p>
+          </aside>
           {railOpen && (
             <aside className="rail-panel" aria-label="图层">
               <div className="panel-head">
@@ -604,95 +692,6 @@ export function App() {
           </button>
         </div>
       </div>
-
-      <footer className="dock">
-        <div className="year-block">
-          <p className="year-figure">
-            <span className="year-prefix">公元</span>
-            <span className="year-num">{year}</span>
-            <span className="year-unit">年</span>
-          </p>
-          <p className="era-name">{eraLabel(year)}</p>
-        </div>
-        <div className="play-group" role="group" aria-label="播放">
-          <button type="button" onClick={() => setYear((current) => Math.max(265, current - 1))} aria-label="上一年">
-            ‹
-          </button>
-          <button type="button" className={playing ? "on" : ""} aria-pressed={playing} onClick={() => setPlaying((value) => !value)}>
-            {playing ? "暂停" : "播放"}
-          </button>
-          <button type="button" onClick={() => setYear((current) => Math.min(420, current + 1))} aria-label="下一年">
-            ›
-          </button>
-          {SPEEDS.map((item) => (
-            <button
-              key={item.id}
-              type="button"
-              className={speed === item.id ? "on" : ""}
-              aria-pressed={speed === item.id}
-              onClick={() => setSpeed(item.id)}
-            >
-              {item.label}
-            </button>
-          ))}
-          <details className="stories">
-            <summary>纪事</summary>
-            <div className="stories-pop">
-              {STORIES.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  className={story === item.id ? "on" : ""}
-                  onClick={() => {
-                    setPlaying(false);
-                    setStory(item.id);
-                    setStoryStep(0);
-                  }}
-                >
-                  {item.title}
-                </button>
-              ))}
-            </div>
-          </details>
-        </div>
-        <div className="band-wrap">
-          <div className="era-bands" role="listbox" aria-label="时期">
-            {ERA_BANDS.map((band) => {
-              const current = year >= band.from && year <= band.to;
-              return (
-                <button
-                  key={band.short}
-                  type="button"
-                  role="option"
-                  aria-selected={current}
-                  className={current ? "is-now" : ""}
-                  style={{ flexGrow: band.to - band.from + 1, ["--band" as string]: band.band }}
-                  title={`${band.from}–${band.to} ${band.label}`}
-                  onClick={() => setYear(band.from)}
-                >
-                  <span>{band.short}</span>
-                </button>
-              );
-            })}
-          </div>
-          <p className="era-current">
-            {ERA_BANDS.find((band) => year >= band.from && year <= band.to)?.label}
-          </p>
-          <input
-            type="range"
-            min={265}
-            max={420}
-            value={year}
-            aria-label="年份"
-            aria-valuetext={`公元${year}年 ${eraLabel(year)}`}
-            onChange={(event) => setYear(Number(event.target.value))}
-          />
-        </div>
-        <p className="situation">{phase.caption}</p>
-        <p className="sr-only" aria-live="polite">
-          公元{year}年。{eraLabel(year)}。{phase.caption}
-        </p>
-      </footer>
       {about && <About onClose={() => setAbout(false)} />}
     </div>
   );
